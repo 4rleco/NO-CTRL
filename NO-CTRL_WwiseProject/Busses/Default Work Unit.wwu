@@ -10,9 +10,51 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Bus Name="Music" ID="{FBC22ABC-4BCA-45F0-AC8D-43376D2A6E80}"/>
+						<Bus Name="Music" ID="{FBC22ABC-4BCA-45F0-AC8D-43376D2A6E80}">
+							<PropertyList>
+								<Property Name="BusVolume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<AuxBus Name="Aux_Reverb_Music" ID="{FE222901-9C41-4866-9D33-B0154AD48370}">
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{990E242F-278D-4CAA-8C9C-41B447C20538}" ShortID="762759258">
+												<PropertyList>
+													<Property Name="Bypass" Type="bool" Value="True"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="Hall_Medium" ID="{50286348-176A-4235-9E4C-CA5F73D87818}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+								</AuxBus>
+							</ChildrenList>
+						</Bus>
 						<Bus Name="SFX" ID="{A623CEBD-95DF-4EF5-A2F1-58D651D1168C}"/>
-						<Bus Name="Ambience" ID="{D89CDEA4-A0A0-4871-AB45-9175BB30E5BD}"/>
+						<Bus Name="Ambience" ID="{D89CDEA4-A0A0-4871-AB45-9175BB30E5BD}">
+							<ChildrenList>
+								<AuxBus Name="Aux_Reverb_Amb" ID="{98A9E3B0-5633-470B-BFC2-6B7D472D798D}">
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{B4481540-2D48-4FC2-838A-7153F947F211}" ShortID="592564018">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="Aluminium_Tank" ID="{0D20C91A-F750-47E0-AE32-00E5F2AA1272}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+								</AuxBus>
+							</ChildrenList>
+						</Bus>
 						<Bus Name="UI" ID="{DA44A641-5E73-41DF-AD7B-0EC9564D3836}"/>
 					</ChildrenList>
 				</Bus>

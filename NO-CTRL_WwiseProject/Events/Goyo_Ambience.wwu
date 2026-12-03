@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{4D34A79F-1D5F-4BFC-8368-A7E70FC66366}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Goyo_Ambience" ID="{4D34A79F-1D5F-4BFC-8368-A7E70FC66366}" PersistMode="Standalone"/>
+		<WorkUnit Name="Goyo_Ambience" ID="{4D34A79F-1D5F-4BFC-8368-A7E70FC66366}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Ambience" ID="{BA8284F1-9B7A-453D-91BC-5373DDFC2EE9}">
+					<ChildrenList>
+						<Action Name="" ID="{C694493E-5D81-46E2-A0B0-4020ED9668B3}" ShortID="288866136">
+							<PropertyList>
+								<Property Name="FadeInCurve" Type="int16" Value="6"/>
+								<Property Name="FadeTime" Type="Real64" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Amb_Switch" ID="{BC9DEB4E-013E-47CF-866A-B89B9A551134}" WorkUnitID="{741DA453-66EE-4EB3-976C-642C52EBBC04}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Ambience" ID="{83EB339E-C25E-428D-8C49-0DED392A25A0}">
+					<ChildrenList>
+						<Action Name="" ID="{8DF4BAA4-C7A9-447F-A946-42A67A46744C}" ShortID="430807763">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="3"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Amb_Switch" ID="{BC9DEB4E-013E-47CF-866A-B89B9A551134}" WorkUnitID="{741DA453-66EE-4EB3-976C-642C52EBBC04}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

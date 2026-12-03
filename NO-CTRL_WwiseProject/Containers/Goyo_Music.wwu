@@ -7,6 +7,11 @@
 					<PropertyList>
 						<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
 						<Property Name="MaxReachedBehavior" Type="int16" Value="1"/>
+						<Property Name="UserAuxSendVolume0" Type="Real64">
+							<ValueList>
+								<Value>-10</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
@@ -30,9 +35,19 @@
 								</MusicTransition>
 							</Custom>
 						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="Aux_Reverb_Music" ID="{FE222901-9C41-4866-9D33-B0154AD48370}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
 					</ReferenceList>
 					<ChildrenList>
 						<MusicPlaylistContainer Name="Music_Level1" ID="{5450B17E-E099-4EA6-B9B4-0675A652CCD9}" ShortID="851994775">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
@@ -93,7 +108,7 @@
 							<ChildrenList>
 								<MusicSegment Name="Song1" ID="{B5185FAD-DE55-4C7F-9C09-FE0342E79521}" ShortID="955296524">
 									<PropertyList>
-										<Property Name="EndPosition" Type="Real64" Value="32000.0039908382"/>
+										<Property Name="EndPosition" Type="Real64" Value="33177.3015421731"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -106,7 +121,7 @@
 									<ChildrenList>
 										<MusicTrack Name="NC_T1_ArpA_1" ID="{16EFB2C0-46F9-4EFB-931B-42E4FB6A2181}" ShortID="485815781">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -165,6 +180,34 @@
 													<MusicTrackSequence Name="" ID="{E71DC317-6752-4A91-ADA3-56991E1DA282}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpA_1" ID="{E130F856-7906-4A03-B2B5-874A5DFFA02C}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpA_1" ID="{E634385B-8076-4908-9958-06D080E369F2}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{AC627605-AA23-4440-BBAB-9AE70958FF05}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpA_1" ID="{8C36EB62-ED71-40B5-B005-C29A31BE131B}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpA_1" ID="{E634385B-8076-4908-9958-06D080E369F2}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{77705F33-2F14-4108-B92B-FADB63A17386}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T1_ArpA_2" ID="{183427B9-74C1-479E-883D-D70812B708A4}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
@@ -176,10 +219,60 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{AC627605-AA23-4440-BBAB-9AE70958FF05}">
+													<MusicTrackSequence Name="" ID="{7C80F387-82E1-4A55-9B36-5B90AB7ABFA5}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpA_2" ID="{E36DD510-B5E9-4FE8-9AD2-E029C72107F5}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpA_2" ID="{93E0F820-6A79-422E-8189-021566A144E6}"/>
+																</MusicClip>
+																<MusicClip Name="NC_T1_ArpA_2" ID="{33F4C1CA-29A0-4095-B68E-35C02452E356}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpA_2" ID="{93E0F820-6A79-422E-8189-021566A144E6}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{31C69E3A-4C67-42C8-989C-526DAA8BA849}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpA_2" ID="{DA628FFC-8185-462D-98D8-AD4DAF9B278E}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpA_2" ID="{93E0F820-6A79-422E-8189-021566A144E6}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{EF06EC6F-238B-46C8-AF63-3144446032EF}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T1_ArpA_3" ID="{B33079CC-E115-45B1-93B2-60A3B42A1C34}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpA_3" ID="{4C739067-D668-4872-BAD8-2FEECBE620D9}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{B9B02DC8-CFF0-4F20-9769-73DBDDB31E0B}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpA_3" ID="{A5F5B0D9-D9D2-417F-BFBB-A1C2359DB3D3}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
 																		<Property Name="FadeInMode" Type="int16" Value="0"/>
@@ -195,7 +288,7 @@
 										</MusicTrack>
 										<MusicTrack Name="NC_T1_ArpG_1" ID="{1BD046B9-5D53-47A7-8FF1-4E710CE3B77E}" ShortID="74597276">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -254,6 +347,34 @@
 													<MusicTrackSequence Name="" ID="{5C8043C9-6232-4009-99BB-F5FF9A9072E3}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpG_1" ID="{27D19391-FD6A-418C-BA3A-A1ED048D2814}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpG_1" ID="{968D3D7A-8ACB-4773-AA3D-DCF13FA3345C}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{3AA5BE6C-B731-49BC-BDDB-A5DCDE098F50}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpG_1" ID="{6782EABE-45AC-4E4C-ACDB-5DCEDA45D9C9}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpG_1" ID="{968D3D7A-8ACB-4773-AA3D-DCF13FA3345C}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{99D9B46A-362E-444E-96A7-FB6CDD250EAA}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T1_ArpG_2" ID="{38E3F9DD-6480-438F-B785-15627925C19A}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
@@ -265,10 +386,52 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{3AA5BE6C-B731-49BC-BDDB-A5DCDE098F50}">
+													<MusicTrackSequence Name="" ID="{2CEF0012-B6CA-45A3-A23D-8B70FE03CAF7}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpG_2" ID="{EAE3AEDF-60A5-465F-B9B1-2376D729EAF7}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpG_2" ID="{5005690A-44AF-45F3-AAA7-40CD6FD29B7A}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{6DBD6B85-0146-4033-97CB-D444D092CFEB}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpG_2" ID="{CA506476-3AAA-4A85-9687-1AE2B361301F}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpG_2" ID="{5005690A-44AF-45F3-AAA7-40CD6FD29B7A}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{38ADE165-0F2C-4BCB-9547-633E953C2271}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T1_ArpG_3" ID="{3ADF4236-56D2-4954-B31F-5E230D0C9A89}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T1_ArpG_3" ID="{B3A36C4F-278C-4C3C-9E2B-40889D0BDA31}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{69FCFE68-09C0-4FF9-972A-A0DF8D19FC69}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T1_ArpG_3" ID="{8B093201-AE62-4474-ADCE-2C51D9BC345A}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="32000"/>
 																		<Property Name="FadeInMode" Type="int16" Value="0"/>
@@ -483,6 +646,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="Music_Level2" ID="{2FF9E372-E28E-4E2D-AB21-FADCBA93E4A5}" ShortID="465388501">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
@@ -545,7 +715,7 @@
 									<ChildrenList>
 										<MusicTrack Name="NC_T2_ArpA_1" ID="{CDD2C7DA-17A4-4188-9B4B-097837269C36}" ShortID="204059001">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -604,6 +774,34 @@
 													<MusicTrackSequence Name="" ID="{8A4AC2F9-DCA2-48F7-84E9-1FCEF10F04AD}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpA_1" ID="{6C63F369-01E2-457A-85FE-9FDDDA2DF0EC}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpA_1" ID="{DAACB4D9-F589-4CC2-88C9-49512805EA03}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{455793F4-3699-4CCF-AD1E-F9C33A68ED5C}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpA_1" ID="{9DD2890F-43CF-466C-8CF8-0F3CFBC94FC0}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpA_1" ID="{DAACB4D9-F589-4CC2-88C9-49512805EA03}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{4624B00C-93B5-49D1-BBFA-E833F312CE29}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_ArpA_2" ID="{822B33E0-BBE2-4D19-888F-0B056F5C7C63}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
@@ -615,7 +813,35 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{455793F4-3699-4CCF-AD1E-F9C33A68ED5C}">
+													<MusicTrackSequence Name="" ID="{738C35C9-BE13-4D0B-AA00-59BE65130E46}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpA_2" ID="{203007BD-A39E-450D-B2E5-04A63BA9FAFB}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpA_2" ID="{2F549C07-D384-401F-AE2A-C8DC5444178B}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{BC87CBCA-AF7A-4A5C-AFAA-253200A14CBF}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpA_2" ID="{F6896325-47B5-48A3-8656-6995927FD7B6}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpA_2" ID="{2F549C07-D384-401F-AE2A-C8DC5444178B}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{689FD6BB-1A64-449F-B874-B8BA94CBF8A7}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_ArpA_3" ID="{0791A4DF-4E68-4E7E-82AB-FB37F9CD8A8D}">
@@ -629,12 +855,41 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{055C1F9C-8BD7-4407-B3EA-5ACFC94FFA1D}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpA_3" ID="{2EDDE77A-ABBE-45BE-AD6A-D054754B76AD}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpA_3" ID="{E0931D23-1313-4757-B4C3-978755BC4F87}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{E4354774-6EB8-43A1-BD7B-3F528F96010F}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpA_3" ID="{F753459A-2AF4-4D73-B3F3-7A1851179BBD}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpA_3" ID="{E0931D23-1313-4757-B4C3-978755BC4F87}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{089D6D80-F3F5-432A-800A-ACB1F35EDE35}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
 										<MusicTrack Name="NC_T2_ArpG_1" ID="{73FE7102-19D6-4A24-973A-4FFDFAC57DDE}" ShortID="1038719741">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -693,6 +948,34 @@
 													<MusicTrackSequence Name="" ID="{20A93BD7-5A42-44F0-9AD9-DA30F1CEA7EC}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpG_1" ID="{7661CA9C-8D8B-4B7D-B7CE-E5BD7C461EA5}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpG_1" ID="{77225521-99F7-4FA5-BEC6-9DF2603C5A74}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{44743915-9833-4AE7-838C-80FFC3510937}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpG_1" ID="{3E7C9025-6204-455B-B907-AECB78A46AA3}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpG_1" ID="{77225521-99F7-4FA5-BEC6-9DF2603C5A74}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{A13D5EB0-8617-4703-B1BA-BD0641E19D73}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_ArpG_2" ID="{0BBFF22E-CCE1-4569-91DE-2E6171E981C8}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
@@ -704,7 +987,35 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{44743915-9833-4AE7-838C-80FFC3510937}">
+													<MusicTrackSequence Name="" ID="{5E9E027D-4EEC-4B4E-B17A-2139C6D1AEBC}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpG_2" ID="{1EE43BD4-9032-4933-981A-8B5F20C04900}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpG_2" ID="{D3CA8823-75A2-4975-92B1-5ED1E5C31BE5}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{D799F374-1211-4699-BA04-5966BFA96631}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpG_2" ID="{91BC0D62-716B-480F-A13C-71692B559B0E}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpG_2" ID="{D3CA8823-75A2-4975-92B1-5ED1E5C31BE5}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{3E52760B-DEE5-4934-92F2-00AEF6079C23}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_ArpG_3" ID="{A229C8E5-ABD8-486E-AF2C-1A90DBCEC7D0}">
@@ -718,7 +1029,21 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{A13D5EB0-8617-4703-B1BA-BD0641E19D73}"/>
+													<MusicTrackSequence Name="" ID="{BA16DBF7-D2E0-4AB1-BB7B-A551514A4C52}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_ArpG_3" ID="{B88AE99B-1193-42CC-BAD0-7CE27BF3C68E}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_ArpG_3" ID="{1128D907-5F3A-4FB6-9613-C21462949697}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{549FD575-644E-46E9-8FEB-CF3251A6A8B0}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
@@ -771,7 +1096,7 @@
 										</MusicTrack>
 										<MusicTrack Name="NC_T2_Pads_1" ID="{87CE8061-FFF4-4CD6-9B8C-9DB9DD51114A}" ShortID="923030535">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -823,6 +1148,20 @@
 													<MusicTrackSequence Name="" ID="{B5106DB0-F504-4E03-B6AE-4966F918474B}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_Pads_1" ID="{8F109196-BDDA-4590-A1E2-44BA25029DF5}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_Pads_1" ID="{8D3A07EB-88F4-4CFF-8E2D-153D13D5E179}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{F42160FA-939D-4886-AD3C-77B06FFBCD56}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_Pads_2" ID="{CB5DB654-3EB3-4CCF-A601-189DDAAEDA7D}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
@@ -834,13 +1173,27 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{F42160FA-939D-4886-AD3C-77B06FFBCD56}"/>
+													<MusicTrackSequence Name="" ID="{6695033C-F99D-4B1A-A9CE-6A2F348FCCC3}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_Pads_2" ID="{A6BE7AA4-FA26-41BC-A232-3BBC0A40057C}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_Pads_2" ID="{078643D2-5E83-4F76-87E1-F2E9DFF42A04}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{36A9C103-7139-401B-A985-9C684AD74ADC}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
 										<MusicTrack Name="NC_T2_Perc_1" ID="{D265B0B6-F3DC-4773-8322-3F8A7143A456}" ShortID="714556911">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -899,6 +1252,34 @@
 													<MusicTrackSequence Name="" ID="{3DF2ACF3-183D-4FED-89D5-C1F8D114BAA5}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_Perc_1" ID="{3319F5CD-1273-41E5-9440-38BB6B8A6AF4}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_Perc_1" ID="{20120AC4-82DF-4417-9420-458557971BEB}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{0578551A-866F-4F2C-B2DC-00637D80C7E4}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T2_Perc_2" ID="{B3C33ACA-93BD-4DEC-957C-AB4FD24C8854}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T2_Perc_2" ID="{45E5E5C3-5597-4C35-9BD4-1CDBBE51ABBD}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{DA212056-C930-4721-8FBB-CD654530B6FA}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_Perc_2" ID="{493195AE-2C50-4A71-863B-6015327B5633}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="9600"/>
@@ -910,7 +1291,7 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{0578551A-866F-4F2C-B2DC-00637D80C7E4}">
+													<MusicTrackSequence Name="" ID="{B9FCAFCC-2B3E-4D90-A779-B8CFC814A4D6}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T2_Perc_3" ID="{ADBF08D9-E361-4182-BFB6-A87D5A8EF7DC}">
@@ -924,6 +1305,7 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{DFECBECD-4C31-48CF-A09A-E7F1775227EC}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
@@ -934,7 +1316,7 @@
 											<MusicCue Name="Exit Cue" ID="{2BD49D95-9A29-432D-B446-6A36DC7C2A81}">
 												<PropertyList>
 													<Property Name="CueType" Type="int16" Value="1"/>
-													<Property Name="TimeMs" Type="Real64" Value="9625"/>
+													<Property Name="TimeMs" Type="Real64" Value="9600"/>
 												</PropertyList>
 											</MusicCue>
 										</ObjectList>
@@ -943,6 +1325,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="Music_Level3" ID="{633D43AA-BEF0-4D25-B410-9C6B9900B6DB}" ShortID="129684992">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
@@ -1005,7 +1394,7 @@
 									<ChildrenList>
 										<MusicTrack Name="NC_T3_ArpA_1" ID="{7ABB8804-C898-4C25-9866-F699062B86B5}" ShortID="304643844">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -1064,6 +1453,34 @@
 													<MusicTrackSequence Name="" ID="{4DF27566-4113-488B-8068-8752C6FE251B}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpA_1" ID="{99731A27-4A94-4A2D-9896-1ABF41F2FDAD}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpA_1" ID="{196C33B8-D154-4BA6-9E47-16C7421C8A85}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{AE411C9C-4FD2-4E48-B754-6D246322270A}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpA_1" ID="{37D380F2-E7EE-4CFB-AF95-108B61F05AD4}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpA_1" ID="{196C33B8-D154-4BA6-9E47-16C7421C8A85}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{AED818AC-EDFC-4618-A103-96369DA97927}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T3_ArpA_2" ID="{2E30E583-6D9D-497E-BC38-ACBB1398A493}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
@@ -1075,7 +1492,35 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{AE411C9C-4FD2-4E48-B754-6D246322270A}">
+													<MusicTrackSequence Name="" ID="{D2F47B83-A725-462D-A462-F211A9A390F9}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpA_2" ID="{0406314D-3D7A-4F4B-8FFF-EE505A2EE203}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpA_2" ID="{FE6B6196-8473-4B86-B5BB-930C5C1CADE2}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{05AC6C3F-0D05-4942-BD63-206B4323C22B}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpA_2" ID="{5C89EE80-0724-4915-9732-D9E06F01E6B4}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpA_2" ID="{FE6B6196-8473-4B86-B5BB-930C5C1CADE2}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{9EC66CEE-CA42-4CE7-9FFC-F5DE1527C1BD}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T3_ArpA_3" ID="{9BC18F2B-2ADD-4755-8837-CD6B4CB937F1}">
@@ -1089,12 +1534,27 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{46ACB150-BDC3-48EA-8E90-5BE232B021B5}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpA_3" ID="{2508B4D3-BC18-42D4-A621-2424B0FCDC89}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpA_3" ID="{71B83ED7-AE16-4B39-BFFE-7F4FE655D2C2}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{9FD54A83-A39A-4B5D-887F-009800771827}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
 										<MusicTrack Name="NC_T3_ArpG_1" ID="{C8F63D0C-D218-452A-A145-9BF52DB929BB}" ShortID="765670382">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -1153,6 +1613,34 @@
 													<MusicTrackSequence Name="" ID="{F4FBD578-FCEA-4982-98F8-1CDFC0B4ED78}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpG_1" ID="{9AD820F4-3DD0-47DD-9A53-54023CE523F1}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpG_1" ID="{4AA07E63-4D0B-4057-BAE7-4C3B68E5D6E4}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{F1C1AE56-680F-4EB7-97E1-AF6CB3B442F4}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpG_1" ID="{D75FE6EB-BC32-45B7-BCF5-3BE829F79198}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpG_1" ID="{4AA07E63-4D0B-4057-BAE7-4C3B68E5D6E4}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{9394C3AB-9041-4CB3-813A-D5D56971AAEB}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T3_ArpG_2" ID="{01F03529-AE2A-4683-A52C-C3A180130AAE}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
@@ -1164,7 +1652,35 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{F1C1AE56-680F-4EB7-97E1-AF6CB3B442F4}">
+													<MusicTrackSequence Name="" ID="{97C9820D-5B0E-41F4-9622-62149B22BC13}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpG_2" ID="{B7D61031-E766-45A3-97E6-42B0A64E4E09}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpG_2" ID="{75C64B00-37D3-4C61-9445-303E4A9AA510}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{4177728B-B062-4B1A-84A3-6E2EC4B688A0}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpG_2" ID="{785204B5-A782-424B-AB70-E67A81E2B197}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpG_2" ID="{75C64B00-37D3-4C61-9445-303E4A9AA510}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{C09D9ECB-7541-46C4-B586-D4DE2AFA844B}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T3_ArpG_3" ID="{7248AA4F-0487-467D-AFDB-D03C12F78E19}">
@@ -1178,6 +1694,21 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{760A2EB7-67F0-41A5-BEC0-F11108BF12F9}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_ArpG_3" ID="{A61D384F-9E3B-4029-B0A3-6A789316C13E}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_ArpG_3" ID="{1C9496C6-D070-4401-810A-03521392E178}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{F29B2D50-BFFE-4657-8EBA-BB9B486B2CF4}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
@@ -1227,7 +1758,7 @@
 										</MusicTrack>
 										<MusicTrack Name="NC_T3_Pad_1" ID="{165F3FD2-5195-424A-82FD-411CDF47C27B}" ShortID="574009026">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -1290,13 +1821,27 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{E948B855-75B3-48B5-BC3A-144763EFB1A7}"/>
+													<MusicTrackSequence Name="" ID="{E948B855-75B3-48B5-BC3A-144763EFB1A7}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_Pad_2" ID="{0C4A8C7C-D361-4EFB-B9A4-E29D23F72093}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_Pad_2" ID="{5D4E55CF-2C64-4CAF-9070-3A3F7577CCB7}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{79456A90-751F-48B5-84AA-E9C05E369EB9}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
 										<MusicTrack Name="NC_T3_Perc_1" ID="{1D685E60-C8A9-4155-B771-70F86E512DC4}" ShortID="529799917">
 											<PropertyList>
-												<Property Name="MusicTrackType" Type="int16" Value="1"/>
+												<Property Name="MusicTrackType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="OutputBus">
@@ -1355,6 +1900,20 @@
 													<MusicTrackSequence Name="" ID="{86141E0C-0397-4265-B47D-31BF038267AD}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_Perc_1" ID="{03BCEB8A-87C9-4B7F-A4A3-AE6170171DE6}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_Perc_1" ID="{50B8A971-850D-4D45-96A8-E974ACB4F1DF}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{1E73E167-0CB0-4F81-89EF-D4051E2708B4}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T3_Perc_2" ID="{D526C06F-3578-4124-86D3-6794BE924DDA}">
 																	<PropertyList>
 																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
@@ -1366,7 +1925,21 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
-													<MusicTrackSequence Name="" ID="{1E73E167-0CB0-4F81-89EF-D4051E2708B4}">
+													<MusicTrackSequence Name="" ID="{CC107725-8C68-4F4A-8EC7-879861877E75}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<MusicClip Name="NC_T3_Perc_2" ID="{53787533-1E19-4613-9FCB-1F7167C39DC4}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8421.0625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="NC_T3_Perc_2" ID="{1DA45BAB-A2D2-4F04-9151-4F8FBF70D197}"/>
+																</MusicClip>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{30F27FB3-2570-4CCA-BB9F-BA44D6178996}">
 														<ObjectLists>
 															<ObjectList Name="Clips">
 																<MusicClip Name="NC_T3_Perc_3" ID="{06E0EBF7-3A30-45A7-9DFB-EB0BD1704CD3}">
@@ -1380,6 +1953,7 @@
 															</ObjectList>
 														</ObjectLists>
 													</MusicTrackSequence>
+													<MusicTrackSequence Name="" ID="{D857CD6F-95A0-4C40-A673-43698A462654}"/>
 												</ObjectList>
 											</ObjectLists>
 										</MusicTrack>
