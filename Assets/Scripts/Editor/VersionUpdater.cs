@@ -88,7 +88,7 @@ public static class VersionUpdater
 
     private static void TrySetVersion (UpdateType updateType)
     {
-        const string targetBranch = "main";
+        const string targetBranch = "Dev";
 
         try
         {
@@ -163,6 +163,7 @@ public static class VersionUpdater
                       $"git tag {newVersion}&&" +
                       $"git push&&" +
                       $"git push --tags";
+
 
         ProcessStartInfo processStartInfo = new ProcessStartInfo()
         {

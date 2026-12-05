@@ -1,5 +1,6 @@
 ﻿using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Administrador_QTE : MonoBehaviour
 {
@@ -7,30 +8,40 @@ public class Administrador_QTE : MonoBehaviour
     [SerializeField] private float timeBetweenQTE = 20f;
     [SerializeField] private float timeToComplete = 10.0f;
 
-    [Header("Referencias UI (TextMeshPro)")]
-    [SerializeField] private TextMeshProUGUI arrowText;
+    [Header("Referencias UI")]
+    [SerializeField] private Image[] arrowImages;
+    [SerializeField] private TextMeshProUGUI timer;
+    [SerializeField] private GameObject timerFrame;
+
+    [Header("Sprites de las flechas")]
+    [SerializeField] private Sprite[] arrowsSprites;
+
+    [Header("Cantidad de teclas")]
+    [SerializeField] private int amountOfKeys = 3;
+
+    [Header("Sonidos")]
+    [SerializeField] private AK.Wwise.Event successEvent;
+    [SerializeField] private AK.Wwise.Event correctKeyEvent;
 
     private float delayTimer;
     private float timeToCompleteTimer;
     private bool qteActive = false;
 
-    private KeyCode correctKey;
+    private KeyCode[] correctKey;
+    private int amountOfCorrectKeys;
     private Vector2 savePrevPlayerPosition;
 
-   
+
     private PlayerActions player;
     private Rigidbody2D playerRb;
 
-    
-    private KeyCode[] arrows = { KeyCode.UpArrow, KeyCode.DownArrow, KeyCode.LeftArrow, KeyCode.RightArrow };
-    private string[] arrowsText = { "PRESIONÁ: ↑ (ARRIBA)", "PRESIONÁ: ↓ (ABAJO)", "PRESIONÁ: ← (IZQUIERDA)", "PRESIONÁ: → (DERECHA)" };
 
-    
-    private string currentArrowBaseText;
+    private KeyCode[] arrows = { KeyCode.UpArrow, KeyCode.DownArrow, KeyCode.LeftArrow, KeyCode.RightArrow };
 
     void Start()
     {
-      
+        amountOfCorrectKeys = 0;
+
         player = FindFirstObjectByType<PlayerActions>();
         if (player != null)
         {
@@ -39,8 +50,7 @@ public class Administrador_QTE : MonoBehaviour
 
         delayTimer = timeBetweenQTE;
 
-        if (arrowText != null)
-            arrowText.gameObject.SetActive(false);
+        HideQTEUI();
     }
 
     void Update()
@@ -51,7 +61,6 @@ public class Administrador_QTE : MonoBehaviour
         }
         else
         {
-            
             if (player != null) player.SetCurrentSpeed(0);
             if (playerRb != null) playerRb.linearVelocity = Vector2.zero;
 
@@ -61,8 +70,8 @@ public class Administrador_QTE : MonoBehaviour
 
     void NormalModeHandler()
     {
-        if(!player.GetPlayerPause())
-        delayTimer -= Time.deltaTime;
+        if (!player.GetPlayerPause())
+            delayTimer -= Time.deltaTime;
 
         if (delayTimer <= 0)
             ActivateQTE();
@@ -75,21 +84,31 @@ public class Administrador_QTE : MonoBehaviour
         qteActive = true;
         timeToCompleteTimer = timeToComplete;
 
-       
         savePrevPlayerPosition = player.transform.position;
 
-       
-        int randomIndex = UnityEngine.Random.Range(0, arrows.Length);
-        correctKey = arrows[randomIndex];
+        correctKey = new KeyCode[amountOfKeys];
 
-       
-        currentArrowBaseText = arrowsText[randomIndex];
+        amountOfCorrectKeys = 0;
 
-       
-        if (arrowText != null)
+        for (int i = 0; i < amountOfKeys; i++)
         {
-            arrowText.color = Color.yellow;
-            arrowText.gameObject.SetActive(true);
+            int randomIndex = Random.Range(0, arrows.Length);
+
+            correctKey[i] = arrows[randomIndex];
+
+            arrowImages[i].sprite = arrowsSprites[randomIndex];
+            arrowImages[i].color = Color.white;
+            arrowImages[i].gameObject.SetActive(true);
+        }
+
+        if (timerFrame != null)
+            timerFrame.SetActive(true);
+
+        if (timer != null)
+        {
+            timer.gameObject.SetActive(true);
+            timer.color = Color.yellow;
+            timer.text = $"{timeToCompleteTimer:F1}s";
         }
     }
 
@@ -97,47 +116,79 @@ public class Administrador_QTE : MonoBehaviour
     {
         timeToCompleteTimer -= Time.deltaTime;
 
-       
-        int segundosRestantes = Mathf.CeilToInt(timeToCompleteTimer);
-
-        if (arrowText != null)
+        if (timer != null)
         {
-           
-            if (timeToCompleteTimer <= 3.0f)
-            {
-                arrowText.color = Color.red;
-            }
-            else
-            {
-                arrowText.color = Color.yellow; 
-            }
+            timer.text = $"{timeToCompleteTimer:F1}s";
 
-            arrowText.text = $"{currentArrowBaseText} [{segundosRestantes}s]";
+            if (timeToCompleteTimer <= 3.0f)
+                timer.color = Color.red;
+            else
+                timer.color = Color.yellow;
         }
 
         if (timeToCompleteTimer <= 0)
         {
             FinishWithFail();
-            return;
         }
 
         if (Input.anyKeyDown)
         {
-            if (Input.GetKeyDown(correctKey))
-                CompleteQTESuccessfuly();
-            else if (PressIncorrectKey())
-                FinishWithFail();
+            if (Input.GetKeyDown(correctKey[amountOfCorrectKeys]))
+            {
+                arrowImages[amountOfCorrectKeys].color = Color.green;
+
+                if (correctKeyEvent != null && correctKeyEvent.IsValid() && player != null)
+                    AkUnitySoundEngine.PostEvent(correctKeyEvent.Id, player.gameObject);
+
+                amountOfCorrectKeys++;
+
+                if (amountOfCorrectKeys >= amountOfKeys)
+                {
+                    CompleteQTESuccessfuly();
+                    return;
+                }
+            }
+            else if (PressIncorrectKey(correctKey[amountOfCorrectKeys]))
+            {
+                timeToCompleteTimer -= 0.5f;
+                amountOfCorrectKeys = 0;
+
+                foreach (Image img in arrowImages)
+                    img.color = Color.white;
+            }
         }
+
+        Debug.Log(timeToCompleteTimer);
     }
 
-    bool PressIncorrectKey()
+    bool PressIncorrectKey(KeyCode currentArrow)
     {
         foreach (KeyCode arrow in arrows)
         {
-            if (Input.GetKeyDown(arrow) && arrow != correctKey)
+            if (Input.GetKeyDown(arrow) && arrow != currentArrow)
+            {
                 return true;
+            }
         }
         return false;
+    }
+
+    void HideQTEUI()
+    {
+        if (arrowImages != null)
+        {
+            foreach (Image img in arrowImages)
+            {
+                if (img != null)
+                    img.gameObject.SetActive(false);
+            }
+        }
+
+        if (timerFrame != null)
+            timerFrame.SetActive(false);
+
+        if (timer != null)
+            timer.gameObject.SetActive(false);
     }
 
     void CompleteQTESuccessfuly()
@@ -145,8 +196,10 @@ public class Administrador_QTE : MonoBehaviour
         qteActive = false;
         delayTimer = timeBetweenQTE;
 
-        if (arrowText != null)
-            arrowText.gameObject.SetActive(false);
+        HideQTEUI();
+
+        if (successEvent != null && successEvent.IsValid() && player != null)
+            AkUnitySoundEngine.PostEvent(successEvent.Id, player.gameObject);
 
         UnityEngine.Debug.Log("¡QTE Correcto! Continuando juego.");
     }
@@ -156,12 +209,11 @@ public class Administrador_QTE : MonoBehaviour
         qteActive = false;
         delayTimer = timeBetweenQTE;
 
-        if (arrowText != null)
-            arrowText.gameObject.SetActive(false);
+        HideQTEUI();
 
         UnityEngine.Debug.Log("¡QTE Fallado! El jugador muere y reinicia en el lugar.");
 
-       
+
         if (player != null)
         {
             player.SetPlayerDied(true);

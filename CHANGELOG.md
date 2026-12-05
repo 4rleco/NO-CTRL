@@ -1,5 +1,127 @@
 # Changelog
 
+## [0.10.0] - 2026-11-20
+
+### New
+
+- Double jump and breakable object tutorials added to the second level.
+- Train lights added.
+- More keys added to the QTE.
+- Game icon added.
+
+### Changes
+
+- Updated Android build to 15 and iOS build to 14.
+- Player random key range shortened.
+- Train assets changed.
+- Second level background fixed.
+- Milliseconds shown in the QTE timer.
+- Screens modified to match the wireframe.
+- Third level background used as the main menu background.
+- Dash bounce on destructible obstacles fixed.
+- Falling animation fixed.
+
+## [0.9.1] - 2026-11-16
+
+### Changes
+
+- Updated Android build to 14 and iOS build to 13.
+- Wwise audio implementation fixed.
+- Options sliders now start at value 1.
+- Third level floor sprite added.
+
+### Known Issues
+
+- Sounds are implemented but cannot be heard; this will be solved in the next version.
+
+## [0.9.0] - 2026-11-16
+
+### New
+
+- Image Campus logo added to the splash screen.
+- Props added to the first level.
+- Destroyable obstacle added to the second level.
+- Player and obstacle sounds.
+
+### Changes
+
+- Updated Android build to 13 and iOS build to 12.
+- First level background updated.
+- Second level background, wires and floor sprites updated.
+- Metal door obstacle updated.
+- Second level transition to the third level updated.
+- Death screen and credits polished.
+- Credits title and name spacing adjusted.
+- Sprite layers fixed.
+
+### Known Issues
+
+- Sound option sliders in the main menu do not work yet.
+- Loop fence sound is missing.
+- Box break sound is missing.
+- Visor broken sound is missing.
+- A blank square appears when the train is coming.
+
+## [0.8.0] - 2026-11-10
+
+### New
+
+- Credits scene.
+- Options panel.
+- Player death animation.
+- Campus slogan icon images.
+
+### Changes
+
+- Updated Android build to 12 and iOS build to 11.
+- Second level obstacle sprites updated.
+- Second level obstacle sizes adjusted.
+- Second fence size adjusted in the first level.
+- First level tutorial colliders updated.
+- Player z position adjusted.
+- UI crouch text replaced with slide.
+- Font link added to the credits.
+- UI position fixed.
+- Player animations fixed.
+- QTE animation fixed.
+- Bounce fixed when the player is in the air.
+
+### Known Issues
+
+- A blank square appears when the train is coming.
+
+## [0.7.0] - 2026-11-02
+
+### New
+
+- Wwise audio integration.
+- Animated cable obstacle.
+- Train alert image.
+- UI background.
+- Cheats to access the different levels.
+- Struggle walking and QTE animations.
+
+### Changes
+
+- Updated Android build to 11 and iOS build to 10.
+- Main menu modified to match the wireframe.
+- Player run animation updated.
+- Tutorial text moved behind other screens.
+- Train collider adjusted.
+- Reset and pause buttons reorganized in the pause screen.
+- Exit button removed from the game UI.
+- Version text removed from the game UI.
+- Game title changed.
+- Player bounce position polished.
+- Player can no longer slide or dash on the death screen.
+- Audio implementation fixed.
+- Particle position fixed while sliding.
+- Camera offset in the third level fixed.
+
+### Known Issues
+
+- A blank square appears when the train is coming.
+
 ## [0.6.1] - 2026-10-27
 
 ### Changes

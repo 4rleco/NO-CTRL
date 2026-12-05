@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -42,7 +43,15 @@ public class PlayerActions : MonoBehaviour
     [SerializeField] private float wallOffset = 1f; // Distancia de seguridad para no quedar pegado dentro de la pared
     [SerializeField] private bool canDestroyObstacles = false;
 
+
+    [Header("Sounds")]
     [SerializeField] private AK.Wwise.Event jumpEvent;
+    [SerializeField] private AK.Wwise.Event dashEvent;
+    [SerializeField] private AK.Wwise.Event slideEvent;
+    [SerializeField] private AK.Wwise.Event runEvent;
+    [SerializeField] private AK.Wwise.Event deathHitEvent;
+    [SerializeField] private float stepInterval = 0.3f;
+    private float stepTimer = 0f;
 
 
 
@@ -68,19 +77,19 @@ public class PlayerActions : MonoBehaviour
     private readonly KeyCode[] upperLine =
     {
         KeyCode.Q, KeyCode.W, KeyCode.E, KeyCode.R, KeyCode.T,
-        KeyCode.Y, KeyCode.U, KeyCode.I, KeyCode.O, KeyCode.P
+        //KeyCode.Y, KeyCode.U, KeyCode.I, KeyCode.O, KeyCode.P
     };
 
     private readonly KeyCode[] middleLine =
     {
         KeyCode.A, KeyCode.S, KeyCode.D, KeyCode.F, KeyCode.G,
-        KeyCode.H, KeyCode.J, KeyCode.K, KeyCode.L
+        //KeyCode.H, KeyCode.J, KeyCode.K, KeyCode.L
     };
 
     private readonly KeyCode[] bottomLine =
     {
         KeyCode.Z, KeyCode.X, KeyCode.C, KeyCode.V,
-        KeyCode.B, KeyCode.N, KeyCode.M
+        //KeyCode.B, KeyCode.N, KeyCode.M
     };
 
     private bool isCrouching = false;
@@ -92,6 +101,7 @@ public class PlayerActions : MonoBehaviour
 
 
     private bool standingOnObstacle = false;
+    private readonly System.Collections.Generic.HashSet<Collider2D> groundColliders = new System.Collections.Generic.HashSet<Collider2D>();
 
     private BoxCollider2D boxCollider;
     private Vector2 colliderOriginalSize;
@@ -113,7 +123,7 @@ public class PlayerActions : MonoBehaviour
 
     void Start()
     {
-        transform.position = startPoint.transform.position;
+        transform.position = new Vector3(startPoint.transform.position.x, startPoint.transform.position.y, -1.0f);
 
         rb = GetComponent<Rigidbody2D>();
         defaultGravity = rb.gravityScale;
@@ -136,7 +146,7 @@ public class PlayerActions : MonoBehaviour
             animator.SetBool("isSliding", false);
             animator.SetBool("isDashing", false);
         }
-        particlesStartPositions= particles.transform.localPosition;
+        particlesStartPositions = particles.transform.localPosition;
     }
 
     void Update()
@@ -145,6 +155,7 @@ public class PlayerActions : MonoBehaviour
         {
 
             animator.SetBool("isSliding", isCrouching);
+
         }
 
         if (currentSpeed < speed)
@@ -158,24 +169,36 @@ public class PlayerActions : MonoBehaviour
             {
                 isPaused = true;
                 Time.timeScale = 0.0f;
+
             }
             else if (Input.GetKeyDown(KeyCode.Escape))
             {
                 isPaused = false;
                 Time.timeScale = 1.0f;
+
             }
         }
 
-        if (!isPaused)
+        if (!isPaused && !playerDied)
         {
-            if (playerDied)
-            {
-                OnPlayerDied();
-            }
-
             if (!isBouncing)
             {
                 transform.Translate(new Vector3(currentSpeed * Time.deltaTime, 0, 0));
+
+            }
+
+            if (isGrounded && !isCrouching && !isDashing && !isBouncing && !qte.GetIsActive())
+            {
+                stepTimer -= Time.deltaTime;
+                if (stepTimer <= 0f)
+                {
+                    AkUnitySoundEngine.PostEvent(runEvent.Id, gameObject);
+                    stepTimer = stepInterval;
+                }
+            }
+            else
+            {
+                stepTimer = 0f;
             }
 
             if (SceneManager.GetActiveScene() != SceneManager.GetSceneByName("ThirdLevel"))
@@ -183,11 +206,13 @@ public class PlayerActions : MonoBehaviour
                 if (Input.GetKeyUp(crouchKey) && isCrouching)
                 {
                     wantsToStandUp = true;
+
                 }
 
                 if (wantsToStandUp && isCrouching)
                 {
                     TryToStandUp();
+
                 }
 
                 if (!qte.GetIsActive())
@@ -198,8 +223,9 @@ public class PlayerActions : MonoBehaviour
                     {
                         Slide();
 
+                        AkUnitySoundEngine.PostEvent(slideEvent.Id, gameObject);
                         PlayerEvents.current.OnPlayerSlideTriggerClose(this);
-                        particles.transform.position=auxParticles.transform.position;
+                        particles.transform.position = auxParticles.transform.position;
                     }
 
                     // --- SALTO (No se permite si está agachado) --
@@ -224,6 +250,7 @@ public class PlayerActions : MonoBehaviour
                     if (Input.GetKeyDown(dashKey) && !isCrouching && canDash && currentSpeed > 0)
                     {
                         dashCoroutine = StartCoroutine(DashRoutine());
+                        AkUnitySoundEngine.PostEvent(dashEvent.Id, gameObject);
 
                         PlayerEvents.current.OnPlayerDashTriggerClose(this);
 
@@ -244,12 +271,13 @@ public class PlayerActions : MonoBehaviour
                         currentKeyTimer += keyTimer;
                     }
 
-                   
+
 
 #if UNITY_EDITOR
                     if (Input.GetKeyDown(KeyCode.F5))
                     {
                         PlayerReset();
+
                     }
 #endif
                     currentKeyTimer -= Time.deltaTime;
@@ -259,17 +287,41 @@ public class PlayerActions : MonoBehaviour
                         animator.SetBool("isGrounded", isGrounded);
                     }
                 }
+
             }
-        }          
+            else
+            {
+                if (animator != null)
+                {
+                    bool qteActive = qte.GetIsActive();
+
+                    animator.SetBool("isQTE", qteActive);
+                    animator.SetBool("isWalking", !qteActive);
+                    animator.SetBool("isGrounded", isGrounded);
+                }
+
+            }
+
+        }
+        if (isGrounded == false) animator.SetBool("isGrounded", isGrounded);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+
         if (collision.gameObject.CompareTag("MortalObstacle"))
         {
+            Train train = collision.collider.GetComponentInParent<Train>();
+            if (train != null && !playerDied) train.PlayHit();
+
+            ElectricFence fence = collision.collider.GetComponentInParent<ElectricFence>();
+            if (fence != null && !playerDied) fence.PlayHit();
+
+
+            if (train == null && fence == null && !playerDied) PlayDeathHit();
+
             playerDied = true;
             rb.linearVelocity = Vector2.zero;
-            OnPlayerDied();
         }
         else if (collision.gameObject.CompareTag("Floor"))
         {
@@ -279,12 +331,14 @@ public class PlayerActions : MonoBehaviour
             {
                 isGrounded = true;
                 jumpsRemaining = maxJumps;
+                groundColliders.Add(collision.collider);
             }
         }
 
-        if (isDashing && canDestroyObstacles && collision.gameObject.CompareTag("DestroyObstacle"))
+        if (isDashing && !isBouncing && canDestroyObstacles && collision.gameObject.CompareTag("DestroyObstacle"))
         {
             Destroy(collision.gameObject);
+            return;
         }
 
         if (collision.gameObject.CompareTag("Obstacle") || collision.gameObject.CompareTag("DestroyObstacle"))
@@ -295,6 +349,7 @@ public class PlayerActions : MonoBehaviour
                 isGrounded = true;
                 standingOnObstacle = true;
                 jumpsRemaining = maxJumps;
+                groundColliders.Add(collision.collider);
             }
             else
             {
@@ -310,7 +365,7 @@ public class PlayerActions : MonoBehaviour
                         if (animator != null) animator.SetBool("isDashing", false);
                     }
 
-                    bounceCoroutine = StartCoroutine(BounceCorutine());
+                    bounceCoroutine = StartCoroutine(BounceCorutine(contactPoint));
                 }
             }
         }
@@ -320,14 +375,16 @@ public class PlayerActions : MonoBehaviour
             playerWin = true;
         }
     }
-    private IEnumerator BounceCorutine()
+    private IEnumerator BounceCorutine(Vector2 contactPoint)
     {
         isBouncing = true;
         isDashing = true;
 
         if (animator != null) animator.SetBool("isBouncing", true);
         float directionX = -Mathf.Sign(currentSpeed);
+        float directionY = -0.3f;
         Vector2 dasDirection = new Vector2(directionX, 0f);
+
 
         float efectiveDistance = bounceDistance;
 
@@ -339,11 +396,35 @@ public class PlayerActions : MonoBehaviour
 
         while (Mathf.Abs(transform.position.x - startX) < efectiveDistance && currentSpeed > 0 && elapsed < maxTime)
         {
-            transform.position += new Vector3(directionX * bounceSpeed * Time.deltaTime, 0f, 0f);
+            //if (!isGrounded && contactPoint.y > transform.position.y)
+            //{
+            //    transform.position += new Vector3(0f, directionY * bounceSpeed * Time.deltaTime, 0f);
+            //}
+            //else 
+            if (!isGrounded)
+            {
+                transform.position += new Vector3(directionX * bounceSpeed * Time.deltaTime, directionY * bounceSpeed * Time.deltaTime, 0f);
+                Debug.Log("bounce");
+            }
+            else
+            {
+                transform.position += new Vector3(directionX * bounceSpeed * Time.deltaTime, 0f, 0f);
+            }
             elapsed += Time.deltaTime;
             yield return null;
         }
+
         elapsed = 0;
+
+        float fallTimer = 0f;
+
+        while (!isGrounded && !playerDied && fallTimer < 4f)
+        {
+            transform.position += new Vector3(directionX * bounceSpeed * Time.deltaTime, directionY * bounceSpeed * Time.deltaTime, 0f);
+            fallTimer += Time.deltaTime;
+            yield return null;
+        }
+
         if (animator != null) animator.SetBool("isBouncing", false);
 
         while (elapsed < bounceWaitTime)
@@ -362,6 +443,9 @@ public class PlayerActions : MonoBehaviour
 
     private void OnCollisionExit2D(Collision2D collision)
     {
+        groundColliders.Remove(collision.collider);
+        groundColliders.RemoveWhere(c => c == null);
+        if (groundColliders.Count == 0) isGrounded = false;
 
         bool leftFloor = collision.gameObject.CompareTag("Floor");
         bool leftObstacleTop = standingOnObstacle &&
@@ -369,7 +453,7 @@ public class PlayerActions : MonoBehaviour
 
         if (leftFloor || leftObstacleTop)
         {
-            isGrounded = false;
+            // isGrounded = false;
             standingOnObstacle = false;
 
             if (isCrouching && !IsThereRoofAbove())
@@ -481,7 +565,7 @@ public class PlayerActions : MonoBehaviour
             boxCollider.offset = new Vector2(colliderOriginalOffset.x, colliderOriginalOffset.y - (reduccion / 2f));
         }
 
-      
+
     }
 
     private void TryToStandUp()
@@ -517,7 +601,6 @@ public class PlayerActions : MonoBehaviour
 
     private IEnumerator DashRoutine()
     {
-
         isDashing = true;
 
         if (animator != null) animator.SetBool("isDashing", true);
@@ -529,12 +612,16 @@ public class PlayerActions : MonoBehaviour
         Vector2 castOrigin = (Vector2)transform.position + boxCollider.offset;
         Vector2 boxSize = new Vector2(0.05f, boxCollider.size.y * 0.9f);
 
-        RaycastHit2D hit = Physics2D.BoxCast(castOrigin, boxSize, 0f, dasDirection, dashDistance, dashObstacleLayer);
+        RaycastHit2D[] hits = Physics2D.BoxCastAll(castOrigin, boxSize, 0f, dasDirection, dashDistance, dashObstacleLayer);
 
-        if (hit.collider != null)
+        foreach (RaycastHit2D hit in hits)
         {
+            if (hit.collider == null) continue;
+            if (canDestroyObstacles && hit.collider.CompareTag("DestroyObstacle")) continue;
+
             efectiveDistance = hit.distance - wallOffset;
             if (efectiveDistance < 0) efectiveDistance = 0;
+            break;
         }
 
         float startX = transform.position.x;
@@ -560,38 +647,11 @@ public class PlayerActions : MonoBehaviour
         dashTimer = dashCooldown;
     }
 
-    private void OnPlayerDied()
-    {
-        if (dashCoroutine != null)
-        {
-            StopCoroutine(dashCoroutine);
-            dashCoroutine = null;
-        }
-
-        isDashing = false;
-
-        if (!playerDied)
-        {
-            rb.gravityScale = defaultGravity;
-            rb.linearVelocity = Vector2.zero;
-
-            currentSpeed = speed;
-
-            transform.position = startPoint.transform.position;
-
-            if (animator != null)
-            {
-                animator.SetBool("isDashing", false);
-                animator.SetBool("isSliding", false);
-            }
-
-            PlayerEvents.current.OnPlayerDeath(this);
-        }
-    }
-
     private void PlayerReset()
     {
         transform.position = startPoint.transform.position;
+        rb.linearVelocity = Vector2.zero;
+        isGrounded = true;
         Time.timeScale = 1;
     }
 
@@ -635,7 +695,16 @@ public class PlayerActions : MonoBehaviour
     }
     public void SetPlayerDied(bool died)
     {
+
+        if (died && !playerDied) PlayDeathHit();
         playerDied = died;
+    }
+
+
+    private void PlayDeathHit()
+    {
+        if (deathHitEvent != null && deathHitEvent.IsValid())
+            AkUnitySoundEngine.PostEvent(deathHitEvent.Id, gameObject);
     }
 
     public void SetPlayerWin(bool win)
