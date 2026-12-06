@@ -15,4 +15,4 @@ MonoBehaviour:
   objectName: Play_Music_Placeholder
   id: 51444113
   guid: BE424421-D64A-4EA7-9D12-0E3FEF5C592B
-  IsInUserDefinedSoundBank: 0
+  IsInUserDefinedSoundBank: 1

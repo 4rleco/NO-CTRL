@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1911540104",
+    "Type": "Bus",
+    "GUID": "{FE222901-9C41-4866-9D33-B0154AD48370}",
+    "Language": "SFX",
+    "Hash": "{00332DEB-7E3F-5B79-6DB1-52CCA8792AED}",
+    "ObjectPath": "Aux_Reverb_Music",
+    "ShortName": "Aux_Reverb_Music",
+    "Path": "Bus/Aux_Reverb_Music.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "3451596814",
+       "Name": "Hall_Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Halls\\Hall_Medium",
+       "GUID": "{50286348-176A-4235-9E4C-CA5F73D87818}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "1911540104",
+      "Name": "Aux_Reverb_Music",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Music\\Aux_Reverb_Music",
+      "GUID": "{FE222901-9C41-4866-9D33-B0154AD48370}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3451596814"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{3018D3E8-A73E-9FB1-165B-16E04C1E6493}"
+ }
+}

@@ -4,9 +4,19 @@ State Group	ID	Name			Wwise Object Path	Notes
 	4091656514	GameState			\Default Work Unit\GameState	
 
 State	ID	Name	State Group			Notes
+	409685056	Nivel1	Level			
+	409685058	Nivel3	Level			
+	409685059	Nivel2	Level			
 	748895195	None	Level			
 	748895195	None	Hack			
+	963973023	QTE	Hack			
+	1160234136	Normal	Hack			
+	89505537	Gameplay	GameState			
+	319258907	Paused	GameState			
 	748895195	None	GameState			
+	2607556080	Menu	GameState			
+	2716678721	Victory	GameState			
+	4158285989	GameOver	GameState			
 
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	85412153	Ambience			\Default Work Unit\Main Audio Bus\Ambience	
@@ -14,6 +24,14 @@ Audio Bus	ID	Name			Wwise Object Path	Notes
 	1551306167	UI			\Default Work Unit\Main Audio Bus\UI	
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
 	3991942870	Music			\Default Work Unit\Main Audio Bus\Music	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	1911540104	Aux_Reverb_Music			\Default Work Unit\Main Audio Bus\Music\Aux_Reverb_Music	
+	3704616357	Aux_Reverb_Amb			\Default Work Unit\Main Audio Bus\Ambience\Aux_Reverb_Amb	
+
+Effect plug-ins	ID	Name	Type				Notes
+	3290519051	Aluminium_Tank	Wwise RoomVerb			
+	3451596814	Hall_Medium	Wwise RoomVerb			
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

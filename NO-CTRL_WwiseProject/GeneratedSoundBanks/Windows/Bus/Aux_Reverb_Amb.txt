@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3704616357	Aux_Reverb_Amb			\Default Work Unit\Main Audio Bus\Ambience\Aux_Reverb_Amb	
+
+Effect plug-ins	ID	Name	Type				Notes
+	3290519051	Aluminium_Tank	Wwise RoomVerb			
+

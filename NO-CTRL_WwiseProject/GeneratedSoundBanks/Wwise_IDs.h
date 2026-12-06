@@ -14,9 +14,11 @@ namespace AK
     namespace EVENTS
     {
         static const AkUniqueID JUMP = 3833651337U;
+        static const AkUniqueID PLAY_AMBIENCE = 278617630U;
         static const AkUniqueID PLAY_BOX_BREAK = 3331416737U;
         static const AkUniqueID PLAY_ELECTRICFENCE_HIT = 2794716800U;
         static const AkUniqueID PLAY_ELECTRICFENCE_LOOP = 595894711U;
+        static const AkUniqueID PLAY_MUSIC = 2932040671U;
         static const AkUniqueID PLAY_ROBOT_DASH = 4067620897U;
         static const AkUniqueID PLAY_ROBOT_DOUBLE_JUMP = 2806426033U;
         static const AkUniqueID PLAY_ROBOT_JUMP = 1663612553U;
@@ -25,6 +27,8 @@ namespace AK
         static const AkUniqueID PLAY_TRAIN_HIT = 237193498U;
         static const AkUniqueID PLAY_UI_CONTROLSCHANGE = 913931305U;
         static const AkUniqueID PLAY_VISOR_BROKEN = 3847966365U;
+        static const AkUniqueID STOP_AMBIENCE = 2477713992U;
+        static const AkUniqueID STOP_MUSIC = 2837384057U;
     } // namespace EVENTS
 
     namespace STATES
@@ -35,7 +39,12 @@ namespace AK
 
             namespace STATE
             {
+                static const AkUniqueID GAMEOVER = 4158285989U;
+                static const AkUniqueID GAMEPLAY = 89505537U;
+                static const AkUniqueID MENU = 2607556080U;
                 static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID PAUSED = 319258907U;
+                static const AkUniqueID VICTORY = 2716678721U;
             } // namespace STATE
         } // namespace GAMESTATE
 
@@ -46,6 +55,8 @@ namespace AK
             namespace STATE
             {
                 static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID NORMAL = 1160234136U;
+                static const AkUniqueID QTE = 963973023U;
             } // namespace STATE
         } // namespace HACK
 
@@ -55,6 +66,9 @@ namespace AK
 
             namespace STATE
             {
+                static const AkUniqueID NIVEL1 = 409685056U;
+                static const AkUniqueID NIVEL2 = 409685059U;
+                static const AkUniqueID NIVEL3 = 409685058U;
                 static const AkUniqueID NONE = 748895195U;
             } // namespace STATE
         } // namespace LEVEL
@@ -69,6 +83,12 @@ namespace AK
         static const AkUniqueID SFX = 393239870U;
         static const AkUniqueID UI = 1551306167U;
     } // namespace BUSSES
+
+    namespace AUX_BUSSES
+    {
+        static const AkUniqueID AUX_REVERB_AMB = 3704616357U;
+        static const AkUniqueID AUX_REVERB_MUSIC = 1911540104U;
+    } // namespace AUX_BUSSES
 
     namespace AUDIO_DEVICES
     {

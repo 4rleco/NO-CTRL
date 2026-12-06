@@ -10,11 +10,29 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B7995853-B259-8E86-E362-928E1ABD67FF}",
+    "Hash": "{C66A54DE-AC88-69E6-C478-CC72722A3AC4}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "3290519051",
+       "Name": "Aluminium_Tank",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Huge Spaces\\Aluminium_Tank",
+       "GUID": "{0D20C91A-F750-47E0-AE32-00E5F2AA1272}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "3451596814",
+       "Name": "Hall_Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Halls\\Hall_Medium",
+       "GUID": "{50286348-176A-4235-9E4C-CA5F73D87818}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
      "AudioDevices": [
       {
        "Id": "2317455096",
@@ -66,6 +84,34 @@
       "GUID": "{FBC22ABC-4BCA-45F0-AC8D-43376D2A6E80}"
      }
     ],
+    "AuxBusses": [
+     {
+      "Id": "1911540104",
+      "Name": "Aux_Reverb_Music",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Music\\Aux_Reverb_Music",
+      "GUID": "{FE222901-9C41-4866-9D33-B0154AD48370}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3451596814"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3704616357",
+      "Name": "Aux_Reverb_Amb",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Ambience\\Aux_Reverb_Amb",
+      "GUID": "{98A9E3B0-5633-470B-BFC2-6B7D472D798D}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3290519051"
+        }
+       ]
+      }
+     }
+    ],
     "StateGroups": [
      {
       "Id": "2782712965",
@@ -73,6 +119,24 @@
       "ObjectPath": "\\States\\Default Work Unit\\Level",
       "GUID": "{D72312C8-9FF6-48F9-9C4D-1DAF4ACDB174}",
       "States": [
+       {
+        "Id": "409685056",
+        "Name": "Nivel1",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\Nivel1",
+        "GUID": "{408E927B-250D-4F24-9089-83E11A7CD894}"
+       },
+       {
+        "Id": "409685058",
+        "Name": "Nivel3",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\Nivel3",
+        "GUID": "{5A7E178C-FB84-43ED-AEA6-3AC0D219982C}"
+       },
+       {
+        "Id": "409685059",
+        "Name": "Nivel2",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\Nivel2",
+        "GUID": "{C61BA99A-AC69-4458-A8DC-D324CE165341}"
+       },
        {
         "Id": "748895195",
         "Name": "None",
@@ -92,6 +156,18 @@
         "Name": "None",
         "ObjectPath": "\\States\\Default Work Unit\\Hack\\None",
         "GUID": "{1250BF6F-8D68-4128-8A4E-150FEF996BC8}"
+       },
+       {
+        "Id": "963973023",
+        "Name": "QTE",
+        "ObjectPath": "\\States\\Default Work Unit\\Hack\\QTE",
+        "GUID": "{7F12AEB1-CBED-4478-BEED-8BECF497EE12}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\Hack\\Normal",
+        "GUID": "{666CC492-57F7-4078-92A4-2DB8AE96A429}"
        }
       ]
      },
@@ -102,16 +178,46 @@
       "GUID": "{2C1AFDD7-EA42-4721-88F3-8AEDA9848475}",
       "States": [
        {
+        "Id": "89505537",
+        "Name": "Gameplay",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Gameplay",
+        "GUID": "{31AB4B36-5312-4950-BBAE-F6D3D17AD179}"
+       },
+       {
+        "Id": "319258907",
+        "Name": "Paused",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Paused",
+        "GUID": "{34E31EE9-1FCB-4B93-88FF-2A5272C942FF}"
+       },
+       {
         "Id": "748895195",
         "Name": "None",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
         "GUID": "{0F731BB1-95BD-487B-B1CA-134C671984CC}"
+       },
+       {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Menu",
+        "GUID": "{0F795BC3-FF44-4B60-AE84-FB1946B724DF}"
+       },
+       {
+        "Id": "2716678721",
+        "Name": "Victory",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Victory",
+        "GUID": "{721B654C-C414-4EE5-920C-E342A017EF26}"
+       },
+       {
+        "Id": "4158285989",
+        "Name": "GameOver",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\GameOver",
+        "GUID": "{85EEE0F8-6779-420B-8980-97AAFCE82456}"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{59041729-9A30-B39B-49B7-56413D07E3F0}"
+  "FileHash": "{939C18E8-3B71-546C-71A9-9E6BEB40613C}"
  }
 }

@@ -1,0 +1,12 @@
+Event	ID	Name			Wwise Object Path	Notes
+	278617630	Play_Ambience			\Goyo_Ambience\Play_Ambience	
+
+State Group	ID	Name			Wwise Object Path	Notes
+	2782712965	Level			\Default Work Unit\Level	
+
+State	ID	Name	State Group			Notes
+	409685056	Nivel1	Level			
+	409685058	Nivel3	Level			
+	409685059	Nivel2	Level			
+	748895195	None	Level			
+

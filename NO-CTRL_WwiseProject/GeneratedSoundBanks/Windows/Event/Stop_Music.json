@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2837384057",
+    "Type": "Event",
+    "GUID": "{939A5FA6-6B4E-4D98-8202-E8E93B3ED771}",
+    "Language": "SFX",
+    "Hash": "{533A9741-AAE5-EECE-59F2-FD0C1F7FFD9A}",
+    "ObjectPath": "Stop_Music",
+    "ShortName": "Stop_Music",
+    "Path": "Event/Stop_Music.bnk",
+    "Events": [
+     {
+      "Id": "2837384057",
+      "Name": "Stop_Music",
+      "ObjectPath": "\\Events\\Goyo_Music\\Stop_Music",
+      "GUID": "{939A5FA6-6B4E-4D98-8202-E8E93B3ED771}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{AC5DEB8A-BA5F-CC16-7854-56E078F1105F}"
+ }
+}

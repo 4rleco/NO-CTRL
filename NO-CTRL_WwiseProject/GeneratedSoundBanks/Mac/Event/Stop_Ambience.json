@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2477713992",
+    "Type": "Event",
+    "GUID": "{83EB339E-C25E-428D-8C49-0DED392A25A0}",
+    "Language": "SFX",
+    "Hash": "{406D6C4E-4F36-E20E-0E3B-7382036FEEF3}",
+    "ObjectPath": "Stop_Ambience",
+    "ShortName": "Stop_Ambience",
+    "Path": "Event/Stop_Ambience.bnk",
+    "Events": [
+     {
+      "Id": "2477713992",
+      "Name": "Stop_Ambience",
+      "ObjectPath": "\\Events\\Goyo_Ambience\\Stop_Ambience",
+      "GUID": "{83EB339E-C25E-428D-8C49-0DED392A25A0}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{91859A3A-101D-3899-E3DC-DB7485F87922}"
+ }
+}

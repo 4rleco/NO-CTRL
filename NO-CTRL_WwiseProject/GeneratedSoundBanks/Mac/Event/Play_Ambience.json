@@ -1,0 +1,214 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "278617630",
+    "Type": "Event",
+    "GUID": "{BA8284F1-9B7A-453D-91BC-5373DDFC2EE9}",
+    "Language": "SFX",
+    "Hash": "{44E32DD5-4F0D-20A6-5BFF-1AAEFCE55E63}",
+    "ObjectPath": "Play_Ambience",
+    "ShortName": "Play_Ambience",
+    "Path": "Event/Play_Ambience.bnk",
+    "Media": [
+     {
+      "Id": "148739140",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_Bed_Loop.wav",
+      "Path": "Media/148739140.wem",
+      "CachePath": "CE/{CE74B56E-09FE-3D11-8278-263D5A58D047}.wem"
+     },
+     {
+      "Id": "249286072",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_Wind_Loop.wav",
+      "Path": "Media/249286072.wem",
+      "CachePath": "AA/{AAC3395F-F789-A67F-5413-F658457F229A}.wem"
+     },
+     {
+      "Id": "317489751",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_L1_OS_Steam_03.wav",
+      "Path": "Media/317489751.wem",
+      "CachePath": "F3/{F37CFC80-D27E-7334-666A-E873B703487E}.wem"
+     },
+     {
+      "Id": "341145804",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_L1_Hum_Loop.wav",
+      "Path": "Media/341145804.wem",
+      "CachePath": "16/{16FEECB9-B834-FDBA-5834-6F1B58D89707}.wem"
+     },
+     {
+      "Id": "525428835",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_L1_OS_Steam_04.wav",
+      "Path": "Media/525428835.wem",
+      "CachePath": "F7/{F74B1511-8EE4-4A82-F6BA-B0A48D18EBB4}.wem"
+     },
+     {
+      "Id": "645352965",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_L1_OS_Steam_01.wav",
+      "Path": "Media/645352965.wem",
+      "CachePath": "70/{70CDD21A-F8F1-383E-6B33-DFB013E679AF}.wem"
+     },
+     {
+      "Id": "958411749",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\AMB_L1_OS_Steam_02.wav",
+      "Path": "Media/958411749.wem",
+      "CachePath": "62/{62492AFD-C776-0894-8AF4-0C1937A921C1}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "278617630",
+      "Name": "Play_Ambience",
+      "ObjectPath": "\\Events\\Goyo_Ambience\\Play_Ambience",
+      "GUID": "{BA8284F1-9B7A-453D-91BC-5373DDFC2EE9}",
+      "DurationType": "Infinite",
+      "AuxBusRefs": [
+       {
+        "Id": "3704616357",
+        "Name": "Aux_Reverb_Amb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Ambience\\Aux_Reverb_Amb",
+        "GUID": "{98A9E3B0-5633-470B-BFC2-6B7D472D798D}"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2782712965",
+         "Id": "409685056",
+         "GUID": "{408E927B-250D-4F24-9089-83E11A7CD894}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "148739140"
+         },
+         {
+          "Id": "317489751"
+         },
+         {
+          "Id": "341145804"
+         },
+         {
+          "Id": "525428835"
+         },
+         {
+          "Id": "645352965"
+         },
+         {
+          "Id": "958411749"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2782712965",
+         "Id": "409685058",
+         "GUID": "{5A7E178C-FB84-43ED-AEA6-3AC0D219982C}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "148739140"
+         },
+         {
+          "Id": "249286072"
+         },
+         {
+          "Id": "341145804"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2782712965",
+         "Id": "409685059",
+         "GUID": "{C61BA99A-AC69-4458-A8DC-D324CE165341}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "148739140"
+         },
+         {
+          "Id": "317489751"
+         },
+         {
+          "Id": "341145804"
+         },
+         {
+          "Id": "525428835"
+         },
+         {
+          "Id": "645352965"
+         },
+         {
+          "Id": "958411749"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "2782712965",
+      "Name": "Level",
+      "ObjectPath": "\\States\\Default Work Unit\\Level",
+      "GUID": "{D72312C8-9FF6-48F9-9C4D-1DAF4ACDB174}",
+      "States": [
+       {
+        "Id": "409685056",
+        "Name": "Nivel1",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\Nivel1",
+        "GUID": "{408E927B-250D-4F24-9089-83E11A7CD894}"
+       },
+       {
+        "Id": "409685058",
+        "Name": "Nivel3",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\Nivel3",
+        "GUID": "{5A7E178C-FB84-43ED-AEA6-3AC0D219982C}"
+       },
+       {
+        "Id": "409685059",
+        "Name": "Nivel2",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\Nivel2",
+        "GUID": "{C61BA99A-AC69-4458-A8DC-D324CE165341}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Level\\None",
+        "GUID": "{EFE8AB30-2D99-4EBB-8E5D-59A401B3F456}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{B6974CFA-AC67-32C4-2B1C-D9C21F3E9521}"
+ }
+}
