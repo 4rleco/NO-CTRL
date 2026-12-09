@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{E33E1163-F50C-4658-A355-0E0B6007B000}",
     "Language": "SFX",
-    "Hash": "{9F632DE0-9077-2555-1A4F-B99BEF63EE82}",
+    "Hash": "{A3F2551F-A1C5-1B8F-2B72-C736123F2C1D}",
     "ObjectPath": "Play_Music",
     "ShortName": "Play_Music",
     "Path": "Event/Play_Music.bnk",
@@ -113,6 +113,15 @@
       "ShortName": "Tema 2\\NC_T2_Pads_1.wav",
       "Path": "Media/352915041.wem",
       "CachePath": "3C/{3C198AAA-4B4D-13E7-EDC5-85B4B97F64D9}.wem"
+     },
+     {
+      "Id": "376915899",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\musica menu.wav",
+      "Path": "Media/376915899.wem",
+      "CachePath": "04/{04CE10A2-8546-C824-6D5B-C25469097234}.wem"
      },
      {
       "Id": "379749755",
@@ -250,6 +259,15 @@
       "CachePath": "63/{638AA88C-6AED-6885-395C-D203C4484FB1}.wem"
      },
      {
+      "Id": "944298774",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Tema 3\\Trancision menu.wav",
+      "Path": "Media/944298774.wem",
+      "CachePath": "9B/{9B0FE0EB-C841-1F3D-6332-D7D287F732FE}.wem"
+     },
+     {
       "Id": "951196168",
       "Language": "SFX",
       "Streaming": "false",
@@ -338,6 +356,11 @@
       "ObjectPath": "\\Events\\Goyo_Music\\Play_Music",
       "GUID": "{E33E1163-F50C-4658-A355-0E0B6007B000}",
       "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "944298774"
+       }
+      ],
       "AuxBusRefs": [
        {
         "Id": "1911540104",
@@ -676,6 +699,29 @@
           ]
          }
         ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "4091656514",
+         "Id": "2607556080",
+         "GUID": "{0F795BC3-FF44-4B60-AE84-FB1946B724DF}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "2782712965",
+           "Id": "748895195",
+           "GUID": "{EFE8AB30-2D99-4EBB-8E5D-59A401B3F456}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "376915899"
+           }
+          ]
+         }
+        ]
        }
       ]
      }
@@ -760,6 +806,6 @@
     ]
    }
   ],
-  "FileHash": "{5F2A9B7B-F679-0759-6828-BB940577DF00}"
+  "FileHash": "{AE3CC77D-D58B-FCE2-8A02-26CA8D05EE26}"
  }
 }

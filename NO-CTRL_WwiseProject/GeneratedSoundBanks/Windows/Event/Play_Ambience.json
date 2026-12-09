@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{BA8284F1-9B7A-453D-91BC-5373DDFC2EE9}",
     "Language": "SFX",
-    "Hash": "{44E32DD5-4F0D-20A6-5BFF-1AAEFCE55E63}",
+    "Hash": "{366A74BD-205A-68B8-F1C1-CA9A6B705650}",
     "ObjectPath": "Play_Ambience",
     "ShortName": "Play_Ambience",
     "Path": "Event/Play_Ambience.bnk",
@@ -23,15 +23,6 @@
       "ShortName": "Tema 3\\AMB_Bed_Loop.wav",
       "Path": "Media/148739140.wem",
       "CachePath": "CE/{CE74B56E-09FE-3D11-8278-263D5A58D047}.wem"
-     },
-     {
-      "Id": "249286072",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Loose",
-      "ShortName": "Tema 3\\AMB_Wind_Loop.wav",
-      "Path": "Media/249286072.wem",
-      "CachePath": "AA/{AAC3395F-F789-A67F-5413-F658457F229A}.wem"
      },
      {
       "Id": "317489751",
@@ -100,7 +91,8 @@
          "GroupType": "State",
          "GroupId": "2782712965",
          "Id": "409685056",
-         "GUID": "{408E927B-250D-4F24-9089-83E11A7CD894}"
+         "GUID": "{408E927B-250D-4F24-9089-83E11A7CD894}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -135,10 +127,19 @@
           "Id": "148739140"
          },
          {
-          "Id": "249286072"
+          "Id": "317489751"
          },
          {
           "Id": "341145804"
+         },
+         {
+          "Id": "525428835"
+         },
+         {
+          "Id": "645352965"
+         },
+         {
+          "Id": "958411749"
          }
         ]
        },
@@ -209,6 +210,6 @@
     ]
    }
   ],
-  "FileHash": "{E25BBDC0-BD8B-2EBD-192B-B1A3E5FDB91E}"
+  "FileHash": "{B4CA822C-8D7E-61D0-287B-F42A5551113B}"
  }
 }
