@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3704616357",
+    "Type": "Bus",
+    "GUID": "{98A9E3B0-5633-470B-BFC2-6B7D472D798D}",
+    "Language": "SFX",
+    "Hash": "{5F6BBD3F-A501-B871-7F97-A702AA486E7C}",
+    "ObjectPath": "Aux_Reverb_Amb",
+    "ShortName": "Aux_Reverb_Amb",
+    "Path": "Bus/Aux_Reverb_Amb.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "3290519051",
+       "Name": "Aluminium_Tank",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Huge Spaces\\Aluminium_Tank",
+       "GUID": "{0D20C91A-F750-47E0-AE32-00E5F2AA1272}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "3704616357",
+      "Name": "Aux_Reverb_Amb",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Ambience\\Aux_Reverb_Amb",
+      "GUID": "{98A9E3B0-5633-470B-BFC2-6B7D472D798D}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3290519051"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{F1C32743-E1A6-B4CC-5F08-290CFD6D79B2}"
+ }
+}
