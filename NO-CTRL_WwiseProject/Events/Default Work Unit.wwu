@@ -14,6 +14,50 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_QTE_Countdown" ID="{A8513945-ACE2-42DE-A289-EF7703886B30}">
+					<ChildrenList>
+						<Action Name="" ID="{E8755B7E-187A-49CB-A9F5-A596B40C2695}" ShortID="244688569">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="QTE_Countdown" ID="{9F5A2D70-DA82-49CD-9F6E-C7E7E1F9CCF7}" WorkUnitID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_QTE_Fail" ID="{AFB98A59-DF1B-4481-96C8-D32D44023521}">
+					<ChildrenList>
+						<Action Name="" ID="{77194D25-3905-4345-AAD7-F3DD49E225BD}" ShortID="497491015">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="QTE_Fail" ID="{5110A3DE-3C7A-458C-8412-0E125F1DD0A9}" WorkUnitID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_QTE_Success" ID="{DB1B1E45-B465-4E37-AD6A-3D2B25DE4D05}">
+					<ChildrenList>
+						<Action Name="" ID="{973A543F-434D-42FD-8EF9-19C7B9A2E4F3}" ShortID="167843886">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="QTE_Success" ID="{5E1A8FCC-5CFE-4A81-A1F7-E90DC0D881F7}" WorkUnitID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Train_Approach" ID="{676C004B-04D4-41B6-B557-B01F8DA44E78}">
+					<ChildrenList>
+						<Action Name="" ID="{391C5680-7206-448A-952A-538787CE583C}" ShortID="513895828">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Train_Approach" ID="{C8921A53-1685-4B29-B09A-433ACB42FF47}" WorkUnitID="{2119E5DF-8FDF-453C-AFEA-67AF71BB724D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

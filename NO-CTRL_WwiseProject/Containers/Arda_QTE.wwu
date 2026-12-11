@@ -1,6 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Arda_QTE" ID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}" PersistMode="Standalone"/>
+		<WorkUnit Name="Arda_QTE" ID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="QTE_Countdown" ID="{9F5A2D70-DA82-49CD-9F6E-C7E7E1F9CCF7}" ShortID="593242672">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="QTE_Countdown" ID="{644310AB-6D02-4C23-AE28-3562D9A1E7FE}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="0.07151"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.07151"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>QTE_Countdown.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="990955932"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="QTE_Countdown" ID="{644310AB-6D02-4C23-AE28-3562D9A1E7FE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="QTE_Fail" ID="{5110A3DE-3C7A-458C-8412-0E125F1DD0A9}" ShortID="551305227">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="QTE_Fail" ID="{F689A596-305C-4F74-BADD-65C6159491B4}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="0.06162"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.06162"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>QTE_Fail.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1049604558"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="QTE_Fail" ID="{F689A596-305C-4F74-BADD-65C6159491B4}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="QTE_Success" ID="{5E1A8FCC-5CFE-4A81-A1F7-E90DC0D881F7}" ShortID="628997183">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="QTE_Success" ID="{D431438D-8963-401E-B532-03682D3A1B6D}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="0.02115"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.02115"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>QTE_Success.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="19613845"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="QTE_Success" ID="{D431438D-8963-401E-B532-03682D3A1B6D}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>

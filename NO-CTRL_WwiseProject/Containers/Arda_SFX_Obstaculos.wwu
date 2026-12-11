@@ -144,6 +144,35 @@
 						<ActiveSource Name="ElectricFence_Hit" ID="{F738AD5D-FF75-4078-99A4-E7C46A47D8D0}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
+				<Sound Name="Train_Approach" ID="{C8921A53-1685-4B29-B09A-433ACB42FF47}" ShortID="365622407">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-2</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Train_Approach" ID="{430BEA93-18F5-44D1-B3CD-238210A12FB6}">
+							<Language>SFX</Language>
+							<AudioFile>Train_Approach.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="164875689"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Train_Approach" ID="{430BEA93-18F5-44D1-B3CD-238210A12FB6}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

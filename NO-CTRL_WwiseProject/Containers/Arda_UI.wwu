@@ -24,6 +24,7 @@
 							<PropertyList>
 								<Property Name="FadeOutDuration" Type="Real64" Value="0.11868"/>
 								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.00283"/>
 								<Property Name="TrimEnd" Type="Real64" Value="0.45385"/>
 							</PropertyList>
 							<Language>SFX</Language>
