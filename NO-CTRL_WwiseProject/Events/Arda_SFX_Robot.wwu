@@ -36,23 +36,23 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_Robot_Double_Jump" ID="{60728CDE-B140-4714-B81B-369B71B95517}">
-					<ChildrenList>
-						<Action Name="" ID="{7638763F-25E5-424F-86CD-121B1B0CF933}" ShortID="1061373787">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Robot_Double_Jump" ID="{2138B4ED-DA97-48C3-88A7-310480E15741}" WorkUnitID="{1747D31B-13B3-493A-82E9-09816228417D}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_Robot_Sparks" ID="{EA547718-1210-4BF3-89DE-4F0B893BE641}">
 					<ChildrenList>
 						<Action Name="" ID="{7C043817-0309-4F89-8D21-7F808A322791}" ShortID="429307491">
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Robot_Sparks" ID="{A1307D60-78F5-4744-8ADE-8AB07736C544}" WorkUnitID="{1747D31B-13B3-493A-82E9-09816228417D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Robot_Slide" ID="{18AB0210-0666-4230-9748-213A40DEC460}">
+					<ChildrenList>
+						<Action Name="" ID="{FD9850D1-F185-422E-B799-DF173159904D}" ShortID="338639773">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Robot_Slide" ID="{CFEB1A41-6FA6-4E34-BF77-17E00BB78C1E}" WorkUnitID="{1747D31B-13B3-493A-82E9-09816228417D}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{F38906D2-2732-4347-9A0D-C2F5A752A1AF}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Arda_QTE" ID="{F38906D2-2732-4347-9A0D-C2F5A752A1AF}" PersistMode="Standalone"/>
+		<WorkUnit Name="Arda_QTE" ID="{F38906D2-2732-4347-9A0D-C2F5A752A1AF}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_QTE_Countdown" ID="{515F8406-EF02-4D23-A8CA-0537B09F012C}">
+					<PropertyList>
+						<Property Name="Inclusion" Type="bool" Value="False"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{188058A5-5B95-46EC-BFEF-85C98394F22E}" ShortID="829691092">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="QTE_Countdown" ID="{5728D625-E62F-4639-993C-CBCD658C4E2E}" WorkUnitID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

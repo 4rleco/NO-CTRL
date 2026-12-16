@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{E33E1163-F50C-4658-A355-0E0B6007B000}",
     "Language": "SFX",
-    "Hash": "{A3F2551F-A1C5-1B8F-2B72-C736123F2C1D}",
+    "Hash": "{858F162E-E565-097F-F3B8-ADA8B427BFE9}",
     "ObjectPath": "Play_Music",
     "ShortName": "Play_Music",
     "Path": "Event/Play_Music.bnk",
@@ -806,6 +806,6 @@
     ]
    }
   ],
-  "FileHash": "{AE3CC77D-D58B-FCE2-8A02-26CA8D05EE26}"
+  "FileHash": "{D27AD431-1685-01A5-EEAF-DDED6ADE326C}"
  }
 }

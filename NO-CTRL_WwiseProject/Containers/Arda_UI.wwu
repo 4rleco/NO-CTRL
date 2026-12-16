@@ -37,6 +37,60 @@
 						<ActiveSource Name="UI_ControlsChange" ID="{3B0EC0ED-25EF-4377-8EAF-D66803FC71F8}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
+				<Sound Name="UI_Negative" ID="{C856F0C2-567A-45C6-80D3-FD3CEFFA2958}" ShortID="439755806">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="UI_Negative" ID="{63EB2773-FC1A-4E07-B9D3-7998B40B231C}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="0.06045"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.06045"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>UI_Negative.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="767481060"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="UI_Negative" ID="{63EB2773-FC1A-4E07-B9D3-7998B40B231C}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="UI_Positive" ID="{964D505B-C93F-44D0-881A-0C7850C7F1F4}" ShortID="34891129">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="UI_Positive" ID="{9471AD0C-0C38-4F69-8595-533ADAA3E513}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="0.02383"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.02383"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>UI_Positive.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="616623803"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="UI_Positive" ID="{9471AD0C-0C38-4F69-8595-533ADAA3E513}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

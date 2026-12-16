@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2519795238",
+    "Type": "Event",
+    "GUID": "{B437B673-9354-4B05-90D1-B0C649412BC0}",
+    "Language": "SFX",
+    "Hash": "{9FB7A264-7D3E-49EB-63CA-B974AD63A0E6}",
+    "ObjectPath": "Play_UI_Negative",
+    "ShortName": "Play_UI_Negative",
+    "Path": "Event/Play_UI_Negative.bnk",
+    "Media": [
+     {
+      "Id": "767481060",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "UI_Negative.wav",
+      "Path": "Media/767481060.wem",
+      "CachePath": "C8/{C8E52AA6-E36A-7189-4930-CA69AE375F8C}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2519795238",
+      "Name": "Play_UI_Negative",
+      "ObjectPath": "\\Events\\Arda_UI\\Play_UI_Negative",
+      "GUID": "{B437B673-9354-4B05-90D1-B0C649412BC0}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.8095083",
+      "DurationMax": "0.8095083",
+      "MediaRefs": [
+       {
+        "Id": "767481060"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{F6FEE3B3-C9F1-3EB2-C4F0-58CB5A23C5D1}"
+ }
+}

@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{EA547718-1210-4BF3-89DE-4F0B893BE641}",
     "Language": "SFX",
-    "Hash": "{6F63B257-2C7B-9516-2315-D98BE981E8D2}",
+    "Hash": "{708747BE-17B0-2CBB-7453-0129F8E03139}",
     "ObjectPath": "Play_Robot_Sparks",
     "ShortName": "Play_Robot_Sparks",
     "Path": "Event/Play_Robot_Sparks.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{3E1B6352-5E6B-39A5-36F9-A3103E364514}"
+  "FileHash": "{F4EB31AC-8F79-506B-0CF2-DF10C4C99E79}"
  }
 }

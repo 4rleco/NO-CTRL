@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1098125654",
+    "Type": "Event",
+    "GUID": "{6747083A-183E-48D6-90CF-603CE6C67232}",
+    "Language": "SFX",
+    "Hash": "{4DFB1DBF-47A2-49BE-55CF-17088ECD64FD}",
+    "ObjectPath": "Play_UI_Positive",
+    "ShortName": "Play_UI_Positive",
+    "Path": "Event/Play_UI_Positive.bnk",
+    "Media": [
+     {
+      "Id": "616623803",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "UI_Positive.wav",
+      "Path": "Media/616623803.wem",
+      "CachePath": "69/{6941DD8D-67B3-2032-6DE8-B15E446E8F0E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1098125654",
+      "Name": "Play_UI_Positive",
+      "ObjectPath": "\\Events\\Arda_UI\\Play_UI_Positive",
+      "GUID": "{6747083A-183E-48D6-90CF-603CE6C67232}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.77883667",
+      "DurationMax": "0.77883667",
+      "MediaRefs": [
+       {
+        "Id": "616623803"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{5E6BC81A-953B-046B-2DAF-835198495252}"
+ }
+}

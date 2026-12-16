@@ -25,6 +25,18 @@
 						<BlendContainer Name="Amb_Level1" ID="{F99AAB3F-06AD-4277-84A2-4AE6CF81DCBD}" ShortID="418594111">
 							<PropertyList>
 								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{9EB16D67-C66A-4019-A27F-08A6A00C4768}"/>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">

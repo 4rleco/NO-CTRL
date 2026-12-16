@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3010725655",
+    "Type": "Event",
+    "GUID": "{BD8D99D4-5ECD-41A6-8C12-D978CEF27609}",
+    "Language": "SFX",
+    "Hash": "{8903856D-9BD8-491D-3732-F459691CBB3E}",
+    "ObjectPath": "Play_Train_Approach",
+    "ShortName": "Play_Train_Approach",
+    "Path": "Event/Play_Train_Approach.bnk",
+    "Media": [
+     {
+      "Id": "631971803",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Train_Approach.wav",
+      "Path": "Media/631971803.wem",
+      "CachePath": "0B/{0B192C0A-E873-6B85-8953-660C6F79476A}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3010725655",
+      "Name": "Play_Train_Approach",
+      "ObjectPath": "\\Events\\Arda_SFX_Obstaculos\\Play_Train_Approach",
+      "GUID": "{BD8D99D4-5ECD-41A6-8C12-D978CEF27609}",
+      "DurationType": "OneShot",
+      "DurationMin": "6",
+      "DurationMax": "6",
+      "MediaRefs": [
+       {
+        "Id": "631971803"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{987D4747-6652-266A-95A1-ACEC0EBEDC65}"
+ }
+}

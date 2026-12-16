@@ -20,7 +20,7 @@
 						</Property>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
-								<Value>-4</Value>
+								<Value>1</Value>
 							</ValueList>
 						</Property>
 					</PropertyList>
@@ -45,51 +45,21 @@
 								<MediaID ID="721752056"/>
 							</MediaIDList>
 						</AudioFileSource>
-					</ChildrenList>
-					<ActiveSourceList>
-						<ActiveSource Name="Robot_Dash01" ID="{FAAB6D07-CA43-4503-A994-2592DBA8289B}" Platform="Linked"/>
-					</ActiveSourceList>
-				</Sound>
-				<Sound Name="Robot_Double_Jump" ID="{2138B4ED-DA97-48C3-88A7-310480E15741}" ShortID="1039676779">
-					<PropertyList>
-						<Property Name="Pitch" Type="int32">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{66300BAC-2430-431A-8A39-7A6309B678F2}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="200"/>
-											<Property Name="Min" Type="Real64" Value="-200"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-					</PropertyList>
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="SFX" ID="{A623CEBD-95DF-4EF5-A2F1-58D651D1168C}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<AudioFileSource Name="Robot_Double_Jump_01" ID="{C57E5F03-6B76-4CE3-86D9-B2A2DE8C8A39}">
+						<AudioFileSource Name="Robot_Dash03" ID="{B3285DF9-50B3-438D-8327-BE4B990BD557}">
 							<PropertyList>
-								<Property Name="FadeInDuration" Type="Real64" Value="0.03965"/>
+								<Property Name="LoopBegin" Type="Real64" Value="0.44464"/>
 								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-								<Property Name="TrimBegin" Type="Real64" Value="0.03965"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.44464"/>
 							</PropertyList>
 							<Language>SFX</Language>
-							<AudioFile>Robot_Double_Jump_01.wav</AudioFile>
+							<AudioFile>Robot_Dash03.wav</AudioFile>
 							<MediaIDList>
-								<MediaID ID="198280550"/>
+								<MediaID ID="3370030"/>
 							</MediaIDList>
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="Robot_Double_Jump_01" ID="{C57E5F03-6B76-4CE3-86D9-B2A2DE8C8A39}" Platform="Linked"/>
+						<ActiveSource Name="Robot_Dash03" ID="{B3285DF9-50B3-438D-8327-BE4B990BD557}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="Robot_Jump" ID="{B509A009-28CA-4941-AC33-B3AAECB0D034}" ShortID="896229235">
@@ -144,6 +114,11 @@
 								</ModifierInfo>
 							</ModifierList>
 						</Property>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-10</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
@@ -173,6 +148,7 @@
 								<ModifierInfo>
 									<Modifier Name="" ID="{AFF360DC-529D-48F4-9288-6FE2FCEAE783}">
 										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
 											<Property Name="Max" Type="Real64" Value="100"/>
 											<Property Name="Min" Type="Real64" Value="-100"/>
 										</PropertyList>
@@ -182,7 +158,7 @@
 						</Property>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
-								<Value>-5</Value>
+								<Value>-6</Value>
 							</ValueList>
 						</Property>
 					</PropertyList>
@@ -210,8 +186,8 @@
 										<Property Name="FadeInDuration" Type="Real64" Value="0.04645"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.05065"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="0.05488"/>
-										<Property Name="TrimEnd" Type="Real64" Value="0.38013"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0318"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.39336"/>
 									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Robot_Step01.wav</AudioFile>
@@ -239,8 +215,8 @@
 										<Property Name="FadeInDuration" Type="Real64" Value="0.04645"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.05065"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="0.37571"/>
-										<Property Name="TrimEnd" Type="Real64" Value="0.71784"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.37307"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.70724"/>
 									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Robot_Step01.wav</AudioFile>
@@ -268,8 +244,8 @@
 										<Property Name="FadeInDuration" Type="Real64" Value="0.04645"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.05065"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="0.69226"/>
-										<Property Name="TrimEnd" Type="Real64" Value="1.06397"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.67637"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.04808"/>
 									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Robot_Step01.wav</AudioFile>
@@ -295,10 +271,10 @@
 								<AudioFileSource Name="Robot_Step01" ID="{D92CE14C-FECE-4999-9A5B-994A6A86E786}">
 									<PropertyList>
 										<Property Name="FadeInDuration" Type="Real64" Value="0.04645"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.05065"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.05859"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="1.0468"/>
-										<Property Name="TrimEnd" Type="Real64" Value="1.39321"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.01766"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.3826"/>
 									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Robot_Step01.wav</AudioFile>
@@ -323,10 +299,10 @@
 							<ChildrenList>
 								<AudioFileSource Name="Robot_Step01" ID="{C6B3D831-A295-4859-A6CD-01B79C616ED8}">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.05491"/>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.03107"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.05065"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="1.3676"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.357"/>
 										<Property Name="TrimEnd" Type="Real64" Value="1.70554"/>
 									</PropertyList>
 									<Language>SFX</Language>
@@ -342,6 +318,53 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
+				<Sound Name="Robot_Slide" ID="{CFEB1A41-6FA6-4E34-BF77-17E00BB78C1E}" ShortID="887941409">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{BD5C5B26-59F9-4BF4-9C41-3708A9F62AE2}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="100"/>
+											<Property Name="Min" Type="Real64" Value="-100"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-3</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Robot_Slide" ID="{4E4EA6B3-09DC-474D-A7D4-4B4BF71D9FCE}">
+							<PropertyList>
+								<Property Name="FadeInDuration" Type="Real64" Value="0.07773"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.55971"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>Robot_Slide.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="813591401"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Robot_Slide" ID="{4E4EA6B3-09DC-474D-A7D4-4B4BF71D9FCE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

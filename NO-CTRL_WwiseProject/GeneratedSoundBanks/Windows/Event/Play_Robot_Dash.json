@@ -10,19 +10,19 @@
     "Type": "Event",
     "GUID": "{9AF85C63-7B25-43AD-B04B-39576F168456}",
     "Language": "SFX",
-    "Hash": "{B5CC6DF0-B372-A3EA-A620-D69EA60A417B}",
+    "Hash": "{E00390E1-728C-14B8-9D00-21ADB0190677}",
     "ObjectPath": "Play_Robot_Dash",
     "ShortName": "Play_Robot_Dash",
     "Path": "Event/Play_Robot_Dash.bnk",
     "Media": [
      {
-      "Id": "721752056",
+      "Id": "3370030",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Loose",
-      "ShortName": "Robot_Dash01.wav",
-      "Path": "Media/721752056.wem",
-      "CachePath": "9D/{9D778679-04D1-BF9D-748A-B01A76D161E2}.wem"
+      "ShortName": "Robot_Dash03.wav",
+      "Path": "Media/3370030.wem",
+      "CachePath": "0F/{0F839D73-51AB-3998-196A-3FAC8CA7F5BE}.wem"
      }
     ],
     "Events": [
@@ -32,17 +32,17 @@
       "ObjectPath": "\\Events\\Arda_SFX_Robot\\Play_Robot_Dash",
       "GUID": "{9AF85C63-7B25-43AD-B04B-39576F168456}",
       "DurationType": "OneShot",
-      "DurationMin": "3.497321",
-      "DurationMax": "4.406348",
+      "DurationMin": "3.1674657",
+      "DurationMax": "3.9907568",
       "MediaRefs": [
        {
-        "Id": "721752056"
+        "Id": "3370030"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{4DDAEF67-D6B3-0B76-FEC6-1F1842EB9D16}"
+  "FileHash": "{314F9E12-786B-D72C-A688-8AE90FE18B79}"
  }
 }

@@ -58,6 +58,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_Train_Approach" ID="{BD8D99D4-5ECD-41A6-8C12-D978CEF27609}">
+					<ChildrenList>
+						<Action Name="" ID="{5F0E374A-9E47-44FB-AC36-45E586745F70}" ShortID="37243421">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Train_Approach" ID="{79CFEC1F-4DF7-434C-9B37-2E4C4DB3DD3E}" WorkUnitID="{2119E5DF-8FDF-453C-AFEA-67AF71BB724D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

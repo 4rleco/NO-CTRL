@@ -20,12 +20,15 @@ namespace AK
         static const AkUniqueID PLAY_ELECTRICFENCE_LOOP = 595894711U;
         static const AkUniqueID PLAY_MUSIC = 2932040671U;
         static const AkUniqueID PLAY_ROBOT_DASH = 4067620897U;
-        static const AkUniqueID PLAY_ROBOT_DOUBLE_JUMP = 2806426033U;
         static const AkUniqueID PLAY_ROBOT_JUMP = 1663612553U;
+        static const AkUniqueID PLAY_ROBOT_SLIDE = 1039287616U;
         static const AkUniqueID PLAY_ROBOT_SPARKS = 741549631U;
         static const AkUniqueID PLAY_ROBOT_STEP = 2746036767U;
+        static const AkUniqueID PLAY_TRAIN_APPROACH = 3010725655U;
         static const AkUniqueID PLAY_TRAIN_HIT = 237193498U;
         static const AkUniqueID PLAY_UI_CONTROLSCHANGE = 913931305U;
+        static const AkUniqueID PLAY_UI_NEGATIVE = 2519795238U;
+        static const AkUniqueID PLAY_UI_POSITIVE = 1098125654U;
         static const AkUniqueID PLAY_VISOR_BROKEN = 3847966365U;
         static const AkUniqueID STOP_AMBIENCE = 2477713992U;
         static const AkUniqueID STOP_MUSIC = 2837384057U;

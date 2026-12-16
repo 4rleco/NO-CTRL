@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{D18A29D9-31BF-4A70-8CAF-F56175598AC7}",
     "Language": "SFX",
-    "Hash": "{B1C7DBB5-DB90-E557-5639-E6AD6677BA5E}",
+    "Hash": "{CF7627F2-7D4F-119A-20CA-759854DE2161}",
     "ObjectPath": "Play_Robot_Step",
     "ShortName": "Play_Robot_Step",
     "Path": "Event/Play_Robot_Step.bnk",
@@ -22,7 +22,7 @@
       "Location": "Loose",
       "ShortName": "Robot_Step01.wav",
       "Path": "Media/180730598.wem",
-      "CachePath": "59/{59B249EA-41FD-4995-A141-855E644560F2}.wem"
+      "CachePath": "14/{14A53A35-FC7F-0157-EE79-F7D0626DD7FE}.wem"
      },
      {
       "Id": "571986919",
@@ -31,7 +31,7 @@
       "Location": "Loose",
       "ShortName": "Robot_Step01.wav",
       "Path": "Media/571986919.wem",
-      "CachePath": "E7/{E7766A9E-57F2-460C-B4B0-8CA2590FE83F}.wem"
+      "CachePath": "8D/{8D05A260-B912-F00E-7599-F30BA8CC03B6}.wem"
      },
      {
       "Id": "597781918",
@@ -40,7 +40,7 @@
       "Location": "Loose",
       "ShortName": "Robot_Step01.wav",
       "Path": "Media/597781918.wem",
-      "CachePath": "5D/{5D6A81BC-2D4A-2E49-43FE-F54DB9C1B378}.wem"
+      "CachePath": "52/{52E91832-36A9-0BE2-2A9A-CAC09FE7EFEA}.wem"
      },
      {
       "Id": "773821810",
@@ -49,7 +49,7 @@
       "Location": "Loose",
       "ShortName": "Robot_Step01.wav",
       "Path": "Media/773821810.wem",
-      "CachePath": "09/{093F6732-ABB9-6B7F-848B-05387FF59D2E}.wem"
+      "CachePath": "55/{559364C9-559E-B077-70E5-891738B99890}.wem"
      },
      {
       "Id": "1047014527",
@@ -58,7 +58,7 @@
       "Location": "Loose",
       "ShortName": "Robot_Step01.wav",
       "Path": "Media/1047014527.wem",
-      "CachePath": "D8/{D82691E9-207D-75CD-6965-C5C731B38FDE}.wem"
+      "CachePath": "1D/{1D673AC5-F89E-D392-CDE8-D6F5B77D6774}.wem"
      }
     ],
     "Events": [
@@ -68,8 +68,8 @@
       "ObjectPath": "\\Events\\Arda_SFX_Robot\\Play_Robot_Step",
       "GUID": "{D18A29D9-31BF-4A70-8CAF-F56175598AC7}",
       "DurationType": "OneShot",
-      "DurationMin": "0.32525",
-      "DurationMax": "0.37171",
+      "DurationMin": "0.31541446",
+      "DurationMax": "0.39381304",
       "MediaRefs": [
        {
         "Id": "180730598"
@@ -91,6 +91,6 @@
     ]
    }
   ],
-  "FileHash": "{64D8980F-B4C9-FFBC-1092-E26115B7A6F0}"
+  "FileHash": "{05B69E6A-3A7F-15F4-977C-BAC42C5BE062}"
  }
 }

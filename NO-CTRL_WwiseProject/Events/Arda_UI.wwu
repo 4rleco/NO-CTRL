@@ -14,6 +14,28 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_UI_Positive" ID="{6747083A-183E-48D6-90CF-603CE6C67232}">
+					<ChildrenList>
+						<Action Name="" ID="{BB52BA71-6624-4C55-AAF0-F2E0BD6F8C82}" ShortID="714330336">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UI_Positive" ID="{964D505B-C93F-44D0-881A-0C7850C7F1F4}" WorkUnitID="{041C3A6A-9A92-4B33-89D6-A045BF5809B6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_UI_Negative" ID="{B437B673-9354-4B05-90D1-B0C649412BC0}">
+					<ChildrenList>
+						<Action Name="" ID="{36EA40D3-2355-4334-9D4E-B9FF3F586934}" ShortID="197745649">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UI_Negative" ID="{C856F0C2-567A-45C6-80D3-FD3CEFFA2958}" WorkUnitID="{041C3A6A-9A92-4B33-89D6-A045BF5809B6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

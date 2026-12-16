@@ -3,7 +3,7 @@
   "Project": {
    "Name": "NO-CTRL_WwiseProject",
    "GUID": "{5BC053AD-A61A-4024-B89A-821D762182E6}",
-   "Generator": "2025.1.11.9262"
+   "Generator": "2025.1.12.9287"
   },
   "CacheRoot": "../.cache",
   "Platforms": [
@@ -31,6 +31,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{998ABE24-83A6-37BB-A311-FD8DDA9A1DC5}"
+  "FileHash": "{69531424-52D7-D0FF-0662-C0517125C2C2}"
  }
 }

@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Arda_QTE" ID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}" PersistMode="Standalone"/>
+		<WorkUnit Name="Arda_QTE" ID="{C02EFCBE-0998-4300-8E88-79EF00B6F023}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="QTE_Countdown" ID="{5728D625-E62F-4639-993C-CBCD658C4E2E}" ShortID="713902105">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{ED131063-4FDE-4DB3-BD62-679A17052E48}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33B53E8D-7CC1-4BA1-A2F9-BF2F2B8E2B90}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="QTE_Countdown" ID="{EF02DB64-05CA-4379-A85D-A226DEF15153}">
+							<Language>SFX</Language>
+							<AudioFile>QTE_Countdown.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="202565997"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="QTE_Countdown" ID="{EF02DB64-05CA-4379-A85D-A226DEF15153}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>
