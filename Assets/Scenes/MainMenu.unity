@@ -2508,6 +2508,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
   versionNumber: {fileID: 1395487587}
   options: {fileID: 1050468531}
+  uiPositive:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 06ecb7124ada457193a40937c9b90e66, type: 2}
+  uiNegative:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 2e80007151bf4641838e4ef1e18099f0, type: 2}
+  exitDelay: 0.4
 --- !u!1001 &706356011854700090
 PrefabInstance:
   m_ObjectHideFlags: 0

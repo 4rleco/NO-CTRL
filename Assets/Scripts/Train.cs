@@ -17,6 +17,10 @@ public class Train : MonoBehaviour
     [SerializeField] private float alertDuration = 2.5f;
 
     [SerializeField] private AK.Wwise.Event hitEvent;
+    [Tooltip("Suena cuando el tren se activa y pasa (Play_Train_Approach)")]
+    [SerializeField] private AK.Wwise.Event approachEvent;
+    [Tooltip("Fade out (ms) del sonido del tren si el jugador muere")]
+    [SerializeField] private int approachFadeOutMs = 300;
 
     private float currentAlertDuration = 0.0f;
 
@@ -69,6 +73,10 @@ public class Train : MonoBehaviour
 
     private void OnActivateTrain(bool obj)
     {
+        // Solo suena al pasar de quieto a en movimiento (no si ya estaba andando)
+        if (obj && !enabled && approachEvent != null && approachEvent.IsValid())
+            approachEvent.Post(gameObject);
+
         enabled = obj;
 
         image.enabled = true;
@@ -84,6 +92,10 @@ public class Train : MonoBehaviour
 
     private void OnPlayerDeath(PlayerActions player)
     {
+        // El tren vuelve a su lugar: cortamos su sonido para que no siga sonando
+        if (approachEvent != null && approachEvent.IsValid())
+            approachEvent.Stop(gameObject, approachFadeOutMs);
+
         ResetTrain();
     }
 

@@ -152,7 +152,7 @@ MonoBehaviour:
   slideEvent:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 626d647135f7e5342a8731cc2c427a18, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 8fdf572126074b09a2508a8921c88260, type: 2}
   runEvent:
     idInternal: 0
     valueGuidInternal: 
@@ -5021,6 +5021,10 @@ MonoBehaviour:
   _particleSystem: {fileID: 7345247713239488092}
   timer: 1
   particlesPerBurst: 15
+  sparksEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 626d647135f7e5342a8731cc2c427a18, type: 2}
 --- !u!1 &6245897924153070280
 GameObject:
   m_ObjectHideFlags: 0

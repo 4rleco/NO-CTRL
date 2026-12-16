@@ -674,6 +674,11 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: ecf68afc6316dbb4d80c0351c595c8dc, type: 2}
+  approachEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 27cb63d30da04f6faf15bacfcddd6a7b, type: 2}
+  approachFadeOutMs: 300
 --- !u!1 &6413436620725404020
 GameObject:
   m_ObjectHideFlags: 0
